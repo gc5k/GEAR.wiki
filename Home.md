@@ -2,7 +2,7 @@ Welcome to the **GE**netic **A**nalysis **R**epository (**GEAR**) wiki!
 
 **GEAR** is designed to analyze across-cohorts GWAS summary statistics for complex traits. 
 
-**GEAR** is developed in Java, and requires java runtime environment 7 installed on a system. **GEAR** can be downloaded from this [site](https://github.com/gc5k/GEAR/archive/master.zip), and its source code is [available](https://github.com/gc5k/FromSVN/tree/cgbwk).
+**GEAR** is developed in Java, and requires java runtime environment 7 installed on a system. **GEAR** can be downloaded from this [site](https://github.com/gc5k/GEAR/releases/tag/v0.911), and its source code is [available](https://github.com/gc5k/FromSVN/tree/cgbwk).
 
 [**A quick tutorial for getting started**](https://github.com/gc5k/GEAR/wiki/Get-started)
 
