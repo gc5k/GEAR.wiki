@@ -22,7 +22,7 @@ There are three kinds of Haseman-Elston regressions implemented. The three optio
 
 --grm
 
-This option will read a pair of files: file.grm.gz, file.grm.id.  The grm files can be generated with [GCTA](http://www.complextraitgenomics.com/software/gcta/index.html).
+This option will read a pair of files: file.grm.gz, file.grm.id. The grm files can be generated with [**grm**](https://github.com/gc5k/GEAR/wiki/Whole-genome-wide-relatedness) option.
 
 --grm-list
 
