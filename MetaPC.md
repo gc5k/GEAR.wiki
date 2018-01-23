@@ -29,7 +29,9 @@ Ambiguous loci, such as A/T and G/C loci, will be eliminated automatically. In t
 Specify a file that lists names of all summary data files to be used in a meta-analysis, one file per line:
 
 gwas1.txt
+
 gwas2.txt
+
 ...
 
 --qt-size <arg>
