@@ -14,7 +14,7 @@ This function uses reported allele frequencies to infer the genetic origin of co
 
 **Data format for summary statistics**
 
-A summary statistic file should have these columns: "SNP", "CHR", "A1", "A2", "CHR", and "RAF". Although the keywords are case-insensitive, and there is no requirement for the order of these columns. "A1" is the reference allele, and "A2" is the other allele. Other columns such as reference allele frequency, standard error of allele frequency can also be included. 
+A summary statistic file should have these columns: "SNP", "CHR", "A1", "A2", and "RAF". Although the keywords are case-insensitive, and there is no requirement for the order of these columns. "A1" is the reference allele, and "A2" is the other allele. Other columns such as reference allele frequency, standard error of allele frequency can also be included. 
 
 |SNP  | CHR | A1 | A2 | RAF |
 |-----|-----|----|----|-----|
@@ -77,16 +77,26 @@ When this option is switched on, "RAF" that specified in --key will be treated a
 
 When this option is switched on, the palindromic loci are also used for analysis. 
 
-Examples
+[HapMap example can be found here, all files zipped in](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/metaPC.zip), 
 
 ~~~~~~~~~~~~
-java -jar gear.jar mpc --meta-batch metalist.txt --qt-size qt-sample-size.txt --key SNP CHR A1 A2 RAF --out test
+java -jar gear.jar mpc --meta-batch meta-frq.txt --qt-size meta-size.txt --key SNP CHR A1 A2 RAF --out hapmap_22
 ~~~~~~~~~~~~
+
+Given 25 cohorts for their chromosome 22 only, the visualization looks like below -- the three major ethnicity cohorts are highlighted  
+
+![HapMap_22](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/HapMapChr22.jpg)
 
 The results will be written into:
+
 '*.msnp' is for SNPs chosen to generate meta-pca.
+
 '*.crm' is for correlation matrix for generating eigenvalues and eigenvector.
+
 '*.mval' is for eigenvalues.
+
 '*.mvec' is for eigenvector.
+
+The latest GEAR package can be found [here](https://github.com/gc5k/GEAR/releases/latest).
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
