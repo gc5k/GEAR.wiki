@@ -87,7 +87,7 @@ PUR_chr1_com
 ~~~~
 
 The illustration of the projected pc for Puerto Ricans as well as HapMap reference is as below
-![pur](https://github.com/gc5k/GEARNoteBook/blob/master/demo/proPC/proPCA.png).
+![pur](https://github.com/gc5k/Pub/blob/master/EigenGWAS/proPCA.png).
 
 In addtion, the above procedure can also be implemented step by step if the user feels interested.
 
