@@ -63,13 +63,15 @@ In the output file TSI_CEU.egwas, it contains fields
 | F<sub>st</sub> | F<sub>st</sub> between group 1 and group 2|
 
 Plot the result for HapMap CEU vs TSI cohorts
-![CEU_TSI](https://github.com/gc5k/GEARNoteBook/blob/master/demo/EigenGWAS/GWAS_FST.jpeg)
+![CEU_TSI](https://github.com/gc5k/Pub/blob/master/EigenGWAS/GWAS_FST.jpeg)
 
 At the top panel,  on Chr 2 the peak is _LCT_ (lactase persistence locus), and on Chr 15 is _HERC2_, _p_-value without GC correction.
 
 At the middle panel, _p_-values with GC correction (P<sub>GC</sub>), in other words with adjustment of genetic drift. 
 
 At the bottom panel, is the correlation between chi-sq test statistic for each marker and F<sub>st</sub> for each marker.
+
+***********
 
 **EigenGWAS has been applied in such as studies below:**
 
