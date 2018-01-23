@@ -1,8 +1,9 @@
-![MetaPC](https://github.com/gc5k/Pub/blob/master/MetaQC/Fig2.png)
-
 ***********
 
 **Meta-PCA for the inference of population structure**
+
+![MetaPC](https://github.com/gc5k/Pub/blob/master/MetaQC/Fig2.png)
+
 
 This function uses reported allele frequencies to infer the genetic origin of cohorts.
 
