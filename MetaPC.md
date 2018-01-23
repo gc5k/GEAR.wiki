@@ -12,7 +12,7 @@ This function uses reported allele frequencies to infer the genetic origin of co
 
 ************
 
-**Data format for summary statistics (see example included below for HapMap cohorts)**
+**Data format for summary statistics** (see data example included below for HapMap cohorts, generated from plink)
 
 A summary statistic file should have these columns: "SNP", "CHR", "A1", "A2", and "RAF". Although the keywords are case-insensitive, and there is no requirement for the order of these columns. "A1" is the reference allele, and "A2" is the other allele. Other columns such as reference allele frequency, standard error of allele frequency can also be included. 
 
@@ -75,15 +75,18 @@ When this option is switched on, "RAF" that specified in --key will be treated a
 
 --keep-atgc
 
-When this option is switched on, the palindromic loci are also used for analysis. 
+When this option is switched on, the palindromic loci are also used for analysis. However, it is not suggested otherwise you are confident that palindromic alleles are lined up to the same strand. 
 
-[HapMap example can be found here, all files zipped in](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/metaPC.zip), 
+********************
+
+**HapMap example**
+The HapMap example file can be [downloaded](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/metaPC.zip) here, and run the command below
 
 ~~~~~~~~~~~~
 java -jar gear.jar mpc --meta-batch meta-frq.txt --qt-size meta-size.txt --key SNP CHR A1 A2 RAF --out hapmap_22
 ~~~~~~~~~~~~
 
-Given 25 cohorts for their chromosome 22 only, the visualization looks like below -- the three major ethnicity cohorts are highlighted  
+Given 25 cohorts for their chromosome 22 only, the meta-PCA visualization looks like below -- the three major ethnicity cohorts are highlighted  
 
 ![HapMap_22](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/HapMapChr22.jpg)
 
