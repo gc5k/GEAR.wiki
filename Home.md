@@ -1,8 +1,8 @@
 Welcome to the **GE**netic **A**nalysis **R**epository (**GEAR**) wiki! 
 
-**GEAR** is designed to analyze across-cohorts GWAS summary statistics for complex traits. 
+**GEAR** is developed in Java, and requires java runtime environment 7 installed on a system. 
 
-**GEAR** is developed in Java, and requires java runtime environment 7 installed on a system. **GEAR** can be downloaded from this [site](https://github.com/gc5k/GEAR/releases/latest).
+The latest release of **GEAR** and its source code can be downloaded [here](https://github.com/gc5k/GEAR/releases/latest).
 
 [**A quick tutorial for getting started**](https://github.com/gc5k/GEAR/wiki/Get-started)
 
@@ -15,7 +15,7 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 
 ![CEU_TSI](https://github.com/gc5k/Pub/blob/master/EigenGWAS/CEU_TSI.png)
 
-**Citation:** [_Heredity_, 2016, 117:51-61](http://www.nature.com/hdy/journal/v117/n1/abs/hdy201625a.html)
+**Citation:** [_Heredity_, 2016, 117:51-61](http://www.nature.com/hdy/journal/v117/n1/abs/hdy201625a.html), {[EigenGWAS download](https://github.com/gc5k/Pub/blob/master/EigenGWAS/EigenGWASHeredity2016.pdf)}
 
 ***
 **2. Variance component analysis for GWAS data**
@@ -24,7 +24,11 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 
 ![HE vs REML](https://github.com/gc5k/Pub/blob/master/HEAssoc/Figcc.jpeg)
 
-**Citations:** [_Front Genet_, 2014, 5:107](http://journal.frontiersin.org/article/10.3389/fgene.2014.00107/full); [_Euro J Hum Genet_, 2016, 24:1810:6](http://www.nature.com/ejhg/journal/v24/n12/abs/ejhg201689a.html)
+**Citations:** 
+
+[_Front Genet_, 2014, 5:107](http://journal.frontiersin.org/article/10.3389/fgene.2014.00107/full), {[HE-IBS paper download](https://github.com/gc5k/Pub/blob/master/HEAssoc/FrontGenet2014Chen.pdf)}
+
+[_Euro J Hum Genet_, 2016, 24:1810:6](http://www.nature.com/ejhg/journal/v24/n12/abs/ejhg201689a.html), {[HE structure paper download](https://github.com/gc5k/Pub/blob/master/HE_EJHG/ReconsiliationGWAS.pdf)}
 
 ***
 **3. GWAS summary statistics** 
@@ -35,7 +39,9 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 
 ![EuroMap](https://github.com/gc5k/Pub/blob/master/MetaQC/smap.png)
 
-**Citation:** [_Euro J Hum Genet_, 2017, 25:137-146](http://www.nature.com/ejhg/journal/v25/n1/abs/ejhg2016106a.html)
+**Citation:** 
+
+[_Euro J Hum Genet_, 2017, 25:137-146](http://www.nature.com/ejhg/journal/v25/n1/abs/ejhg2016106a.html), {[SummaryQC paper download](https://github.com/gc5k/Pub/blob/master/HE_EJHG/ReconsiliationGWAS.pdf)}
 
 ***
 
@@ -48,7 +54,7 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 **5. Genomic profile risk score**
 * [Genomic profile risk score: taking care of palindromic loci easily](https://github.com/gc5k/GEAR/wiki/Genomic-Profile-Risk-Score)
 
-**Citation:** [_Heredity_, 2016, 117:51-61](http://www.nature.com/hdy/journal/v117/n1/abs/hdy201625a.html)
+**Citation:** [_Heredity_, 2016, 117:51-61](http://www.nature.com/hdy/journal/v117/n1/abs/hdy201625a.html), {[EigenGWAS paper download](https://github.com/gc5k/Pub/blob/master/EigenGWAS/EigenGWASHeredity2016.pdf)}
 
 ***
 
@@ -58,7 +64,7 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 * Step 1&2 together: [Synthesize various models using naive summary statistics](https://github.com/gc5k/GEAR/wiki/OATH-bus)
 ![OATH demonstration](https://github.com/gc5k/Pub/blob/master/G3_OATH/3snp.jpg)
 
-**Citations:**[ _G3_, 2017, 7:943-952](http://www.g3journal.org/content/7/3/943)
+**Citations:**[ _G3_, 2017, 7:943-952](http://www.g3journal.org/content/7/3/943), {[G3 paper download](https://github.com/gc5k/Pub/blob/master/G3_OATH/ReproductionG3.pdf)}
 
 ***
 **7. Population genetics**
