@@ -45,7 +45,9 @@ gwas2.txt
 Specify the file in which each line contains the sample size corresponding to rows in meta-batch.
 
 100
+
 200
+
 ...
 
 --cc-size <arg>
@@ -53,7 +55,9 @@ Specify the file in which each line contains the sample size corresponding to ro
 Specify the file in which each line contains the numbers of cases and controls corresponding to each cohort in meta-batch, e.g.
 
 200 300
+
 1000 800
+
 ...
 
 --key <args>
