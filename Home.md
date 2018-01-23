@@ -15,7 +15,7 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 
 ![CEU_TSI](https://github.com/gc5k/Pub/blob/master/EigenGWAS/CEU_TSI.png)
 
-**Citation:** [_Heredity_, 2016, 117:51-61](http://www.nature.com/hdy/journal/v117/n1/abs/hdy201625a.html), {[EigenGWAS download](https://github.com/gc5k/Pub/blob/master/EigenGWAS/EigenGWASHeredity2016.pdf)}
+**Citation:** [_Heredity_, 2016, 117:51-61](http://www.nature.com/hdy/journal/v117/n1/abs/hdy201625a.html), {[EigenGWAS paper download](https://github.com/gc5k/Pub/blob/master/EigenGWAS/EigenGWASHeredity2016.pdf)}
 
 ***
 **2. Variance component analysis for GWAS data**
