@@ -34,7 +34,6 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 * [PPSR for pinpointing overlapping samples between cohorts](https://github.com/gc5k/GEAR/wiki/PPSR)
 
 ![EuroMap](https://github.com/gc5k/Pub/blob/master/MetaQC/smap.png)
-![lambdaMeta](https://github.com/gc5k/Pub/blob/master/MetaQC/Fig3.png)
 
 **Citation:** [_Euro J Hum Genet_, 2017, 25:137-146](http://www.nature.com/ejhg/journal/v25/n1/abs/ejhg2016106a.html)
 
