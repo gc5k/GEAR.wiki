@@ -12,7 +12,7 @@ This function uses reported allele frequencies to infer the genetic origin of co
 
 ************
 
-**Data format for summary statistics** (see data example included below for HapMap cohorts, generated from plink)
+**Data format for summary statistics** (see HapMap example below)
 
 A summary statistic file should have these columns: "SNP", "CHR", "A1", "A2", and "RAF". Although the keywords are case-insensitive, and there is no requirement for the order of these columns. "A1" is the reference allele, and "A2" is the other allele. Other columns such as reference allele frequency, standard error of allele frequency can also be included. 
 
@@ -80,6 +80,7 @@ When this option is switched on, the palindromic loci are also used for analysis
 ********************
 
 **HapMap example**
+
 The HapMap example file can be [downloaded](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/metaPC.zip) here, and run the command below
 
 ~~~~~~~~~~~~
