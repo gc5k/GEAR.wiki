@@ -101,6 +101,8 @@ The results will be written into:
 
 '*.mvec' is for eigenvector.
 
+***************
+
 The latest GEAR package can be found [here](https://github.com/gc5k/GEAR/releases/latest).
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
