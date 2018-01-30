@@ -75,6 +75,8 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 
 **EigenGWAS has been applied in such as studies below:**
 
+Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
+
 Recent natural selection causes adaptive evolution of an avian polygenic trait, [**_Science_**, 2017, 358:368-9](http://science.sciencemag.org/content/358/6361/365)
 
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
@@ -82,5 +84,9 @@ A sex-linked supergene controls sperm morphology and swimming speed in a songbir
 Social and spatial effects on genetic variation between foraging flocks in a wild bird population, [**_Molecular Ecology_**, 2017, 26:5807-19](http://onlinelibrary.wiley.com/doi/10.1111/mec.14291/full)
 
 Ancestors’ dietary patterns and environments could drive positive selection in genes involved in micronutrient metabolism—the case of cofactor transporters, [_**Genes and Nutrition**_, 2017, 12:28](https://genesandnutrition.biomedcentral.com/articles/10.1186/s12263-017-0579-x)
+
+***********
+
+Download the latest [GEAR](https://github.com/gc5k/GEAR/releases/latest)
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
