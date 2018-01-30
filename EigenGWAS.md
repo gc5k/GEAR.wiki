@@ -86,7 +86,6 @@ Social and spatial effects on genetic variation between foraging flocks in a wil
 Ancestors’ dietary patterns and environments could drive positive selection in genes involved in micronutrient metabolism—the case of cofactor transporters, [_**Genes and Nutrition**_, 2017, 12:28](https://genesandnutrition.biomedcentral.com/articles/10.1186/s12263-017-0579-x)
 
 ***********
-
-Download the latest [GEAR](https://github.com/gc5k/GEAR/releases/latest)
+The latest GEAR package can be found [here](https://github.com/gc5k/GEAR/releases/latest).
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
