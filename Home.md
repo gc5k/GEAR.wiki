@@ -28,7 +28,7 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 
 [_Front Genet_, 2014, 5:107](http://journal.frontiersin.org/article/10.3389/fgene.2014.00107/full), {[HE-IBS paper download](https://github.com/gc5k/Pub/blob/master/HEAssoc/FrontGenet2014Chen.pdf)}
 
-[_Euro J Hum Genet_, 2016, 24:1810:6](http://www.nature.com/ejhg/journal/v24/n12/abs/ejhg201689a.html), {[HE structure paper download](https://github.com/gc5k/Pub/blob/master/HE_EJHG/ReconsiliationGWAS.pdf)}
+[_Euro J Hum Genet_, 2016, 24:1810-6](http://www.nature.com/ejhg/journal/v24/n12/abs/ejhg201689a.html), {[HE structure paper download](https://github.com/gc5k/Pub/blob/master/HE_EJHG/ReconsiliationGWAS.pdf)}
 
 ***
 **3. GWAS summary statistics** 
