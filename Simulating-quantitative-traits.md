@@ -75,8 +75,8 @@ Specify the prefix for family ids.
 **Examples**
 
 ~~~~~
-gear simuqt --n 1000 --m 1000 --null-loci 900 --freq 0.45 --ld 0.3 --hsq 0.25 --poly-effect --out test
-gear simuqt --n 1000 --m 1000 --null-loci 500 --unif-freq --rand-ld --hsq 0.2 --effect-file eff.txt --out test
+gear simuqt --n 1000 --m 1000 --null-marker 900 --freq 0.45 --ld 0.3 --hsq 0.25 --poly-effect --out test
+gear simuqt --n 1000 --m 1000 --null-marker 500 --unif-freq --rand-ld --hsq 0.2 --effect-file eff.txt --out test
 gear simuqt --n 1000 --m 1000 --freq-file frq.txt --poly-effect --ld 0.8 --out test
 gear simuqt --n 1000 --m 1000 --freq-file frq.txt --poly-effect --ld-file ld.txt --out test
 ~~~~~
