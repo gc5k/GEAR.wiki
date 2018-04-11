@@ -2,7 +2,7 @@ Welcome to the **GE**netic **A**nalysis **R**epository (**GEAR**) wiki!
 
 **GEAR** is developed in Java, and requires java runtime environment 7 installed on a system. 
 
-The latest release of **GEAR** and its source code can be downloaded [here](https://github.com/gc5k/GEAR/releases/latest).
+The latest release of **GEAR** and its source code can be downloaded [**here**](https://github.com/gc5k/GEAR/releases/latest).
 
 [**A quick tutorial for getting started**](https://github.com/gc5k/GEAR/wiki/Get-started)
 
