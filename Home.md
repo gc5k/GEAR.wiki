@@ -12,6 +12,10 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 
 ***
 
+**0. Data management options**
+
+* [A list of data management options](https://github.com/gc5k/GEAR/wiki/Data-management-options)
+
 **1. EigenGWAS** 
 * [EigenGWAS: finding loci under selection in GWAS data](https://github.com/gc5k/GEAR/wiki/EigenGWAS)
 * [Projected eigenvectors: a much easier way in generating eigenvectors for GWAS data](https://github.com/gc5k/GEAR/wiki/ProPC)
