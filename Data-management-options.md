@@ -11,6 +11,11 @@ GEAR supports data management via the options below. Those options can often be 
 
 --keep/--remove can accept a file with family IDs and within-family ID in the first and the second columns, separated by whitespace, and it keeps/removes all unlisted samples from the current analysis.
 
+* --keep-fam [filename]
+* --remove-fam [filename]
+
+--keep-fam/--remove-fam can accept a file with one family ID per line, and it keeps/removes the families have the listed family IDs from the current analysis.
+
 ***
 
 **SNP selection**
