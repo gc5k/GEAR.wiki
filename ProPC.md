@@ -2,6 +2,8 @@ Projected PC will generate principal components (PC)/eigenvectors based on a ref
 
 The HapMap reference genotype data, the eigenvector scores can be found [HERE](https://www.dropbox.com/s/5w91cvo5u3k6tkb/proBatch.zip?dl=0). The demo is also included.
 
+The latest GEAR can be downloaded [**HERE!**](https://github.com/gc5k/GEAR/releases/latest)
+
 ***
 
 In this procedure the above issues will be solved and consequently makes prediction easier and avoid logistic such as strand issues.
