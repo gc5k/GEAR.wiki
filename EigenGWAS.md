@@ -4,7 +4,11 @@
 
 
 Demon can be downloaded from [HERE@dropbox](https://www.dropbox.com/sh/7fbp5qn0t1ia0ol/AAALkBZbNsxb_MOXgYUY_qlra?dl=0), if not available in China, please try [THERE@JianguoCloud](https://www.jianguoyun.com/p/Da5QS7sQ6srwBRjesxE).
+
+The latest GEAR can be downloaded [**HERE!**](https://github.com/gc5k/GEAR/releases/latest)
+
 ***
+
 
 **Master command:** eigengwas
 
