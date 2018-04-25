@@ -18,20 +18,53 @@ Specify the genotype files in plink binary format.
 
 Specify the eigenvectors that are used from EigenGWAS analysis.
 
---keep
-
-Specify the samples for analysis.
-
 --inbred
 
-If the population is inbred, such as Arabidopsis or rice, please put this option into command.
+If the population is inbred, such as Arabidopsis or rice, please switch this option on.
 
 **Examples**
 ~~~~~~
-java -jar gear.jar eigengwas --bfile TSI_CEU --ev 1 --out TSI_CEU
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --out TSI_CEU
+java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --out arab 
 ~~~~~~
 
-Of note, eigengwas combines three steps, as below, in one. If you want to have more flexibility, you can split the whole eigengwas into three steps below.
+In addition, EigenGWAS supports data management options ([the full list of data management option for GEAR can be found here](https://github.com/gc5k/GEAR/wiki/Data-management-options)). See examples below.
+
+**Example with data option for SNP selection**
+~~~~~~
+#chromosome selection
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --chr 1 4-6 --out TSI_CEU
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --not-chr 1 4-6 --out TSI_CEU
+
+#allele frequency selection
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --maf 0.05 --max-maf 0.45 --out TSI_CEU
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --maf-range 0.05-0.3 0.4-0.5 --out TSI_CEU
+
+#SNP extraction and exclusion
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --extract snp_list1.txt --out TSI_CEU
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --exclude snp_list2.txt --out TSI_CEU
+~~~~~~
+
+**Example with data option for sample selection**
+~~~~~~
+#individual selection
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --keep ind_keep.txt --out TSI_CEU
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --remove ind_rem.txt --out TSI_CEU
+
+#family selection
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --keep-fam fam_keep.txt --out TSI_CEU
+java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --remove-fam fam_rem.txt --out TSI_CEU
+~~~~~~
+
+Of course, individual and SNP selection can be combined together.
+
+**Example with data option for SNP selection**
+~~~~~~
+java -jar gear.jar eigengwas --bfile TSI_CEU --chr 1 4-6 --keep ind_keep.txt --out TSI_CEU
+java -jar gear.jar eigengwas --bfile TSI_CEU --chr 1 4-6 --keep ind_keep.txt --out TSI_CEU
+~~~~~~
+
+Of note, eigengwas option combines three steps, as below, in one. If you want to have more flexibility, you can split the whole eigengwas into three steps below.
 
 ~~~~~~
 java -jar gear.jar grm --bfile TSI_CEU --out TSI_CEU 
