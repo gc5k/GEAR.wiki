@@ -128,18 +128,12 @@ gear profile --bfile test --out test (note: it counts the sum of the reference a
 gear --bfile test --auto-flip-off --bfile test --out test *(Deprecated)*
 ~~~~~~~~~~~~~~~
 
+
 If loading score file in gzip format,
+
 
 ~~~~~~~~~~
 gear --bfile test --score-gz scorefile.gz --bfile test --out test
-~~~~~~~~~
-
-Using different models
-
-~~~~~~~~~~
-gear profile --s scorefile.txt --bfile test --model add --out test
-gear profile --s scorefile.txt --bfile test --model dom --out test
-gear profile --s scorefile.txt --bfile test --model rec --out test
 ~~~~~~~~~~
 
 **Notes**
