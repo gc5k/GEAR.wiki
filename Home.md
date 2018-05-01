@@ -8,8 +8,8 @@ The latest release of **GEAR** can be downloaded [**here**](https://github.com/g
 Contact: Guo-Bo Chen, chenguobo@gmail.com
 
 
+***
 [**A quick tutorial for getting started**](https://github.com/gc5k/GEAR/wiki/Get-started)
-
 ***
 
 **0. Data management options**
