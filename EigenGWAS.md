@@ -112,17 +112,43 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 
 **EigenGWAS has been applied in such as studies below:**
 
+*****************
+1. **Evolution**
+
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
 
 Recent natural selection causes adaptive evolution of an avian polygenic trait, [**_Science_**, 2017, 358:368-9](http://science.sciencemag.org/content/358/6361/365)
+Ancestors’ dietary patterns and environments could drive positive selection in genes involved in micronutrient metabolism—the case of cofactor transporters, [_**Genes and Nutrition**_, 2017, 12:28](https://genesandnutrition.biomedcentral.com/articles/10.1186/s12263-017-0579-x)
+
+
+****************************
+2. **Ecology**
 
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
 
 Social and spatial effects on genetic variation between foraging flocks in a wild bird population, [**_Molecular Ecology_**, 2017, 26:5807-19](http://onlinelibrary.wiley.com/doi/10.1111/mec.14291/full)
+************
 
-Ancestors’ dietary patterns and environments could drive positive selection in genes involved in micronutrient metabolism—the case of cofactor transporters, [_**Genes and Nutrition**_, 2017, 12:28](https://genesandnutrition.biomedcentral.com/articles/10.1186/s12263-017-0579-x)
 
-***********
+3. **Breeding**
+
+Identifying Genetic Differences between Dongxiang Blue-shelled and White Leghorn Chickens using Sequencing Data, [**_G3_**, 2018, 8:469-76](http://www.g3journal.org/content/8/2/469)
+
+Comparison of Genetic Diversity between Chinese and American Soybean (Glycine max (L.)) Accessions Revealed by High-Density SNPs, [**_Front Plant Sci_**, 2017]
+
+Genome-Wide Association Study for Plant Height and Grain Yield in Rice under Contrasting Moisture Regimes, [**_Front Plant Sci_**, 2016, 7:1801](https://www.frontiersin.org/articles/10.3389/fpls.2016.01801/full)
+***************
+
+4. **Human genetics**
+
+Fast principal components analysis reveals independent evolution of ADH1B gene in Europe and East Asia, [**_Am J Hum Genet_**, 2016, 98:456-72](https://linkinghub.elsevier.com/retrieve/pii/S0002-9297(16)00003-3)
+
+Using information of relatives in genomic prediction to apply effective stratified medicine, [**_Sci Reports_**, 2017, 7:42091](https://www.nature.com/articles/srep42091)
+
+Inference on the Genetic Basis of Eye and Skin Color in an Admixed Population via Bayesian Linear Mixed Models, [**_Genetics_**, 2017, 206:1113-25](http://www.genetics.org/content/206/2/1113)
+
+**************
 The latest GEAR package can be found [here](https://github.com/gc5k/GEAR/releases/latest).
+
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
