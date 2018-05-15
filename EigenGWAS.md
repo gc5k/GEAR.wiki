@@ -127,25 +127,24 @@ A sex-linked supergene controls sperm morphology and swimming speed in a songbir
 Social and spatial effects on genetic variation between foraging flocks in a wild bird population, [**_Molecular Ecology_**, 2017, 26:5807-19](http://onlinelibrary.wiley.com/doi/10.1111/mec.14291/full)
 ************
 
-
 3. **Breeding**
 
 Identifying genetic differences between dongxiang blue-shelled and white leghorn chickens using sequencing data, [**_G3_**, 2018, 8:469-76](http://www.g3journal.org/content/8/2/469)
 
-Comparison of genetic diversity between Chinese and American soybean (Glycine max (L.)) accessions revealed by high-density SNPs, [**_Front Plant Sci_**, 2017](https://www.frontiersin.org/articles/10.3389/fpls.2017.02014/full)
+Comparison of genetic diversity between Chinese and American soybean (Glycine max (L.)) accessions revealed by high-density SNPs, [**_Front Plant Sci_**, 2017, 8:2014](https://www.frontiersin.org/articles/10.3389/fpls.2017.02014/full)
 
 Genome-wide association study for plant height and grain yield in rice under contrasting moisture regimes, [**_Front Plant Sci_**, 2016, 7:1801](https://www.frontiersin.org/articles/10.3389/fpls.2016.01801/full)
 ***************
 
 4. **Human genetics**
 
-Fast principal components analysis reveals independent evolution of _ADH1B_ gene in Europe and East Asia, [**_Am J Hum Genet_**, 2016, 98:456-72](https://linkinghub.elsevier.com/retrieve/pii/S0002-9297(16)00003-3)
-
 Using information of relatives in genomic prediction to apply effective stratified medicine, [**_Sci Reports_**, 2017, 7:42091](https://www.nature.com/articles/srep42091)
 
 Inference on the genetic basis of eye and skin color in an admixed population via Bayesian linear mixed models, [**_Genetics_**, 2017, 206:1113-25](http://www.genetics.org/content/206/2/1113)
 
 Ancestors’ dietary patterns and environments could drive positive selection in genes involved in micronutrient metabolism—the case of cofactor transporters, [_**Genes and Nutrition**_, 2017, 12:28](https://genesandnutrition.biomedcentral.com/articles/10.1186/s12263-017-0579-x)
+
+Fast principal components analysis reveals independent evolution of _ADH1B_ gene in Europe and East Asia, [**_Am J Hum Genet_**, 2016, 98:456-72](https://linkinghub.elsevier.com/retrieve/pii/S0002-9297(16)00003-3)
 
 **************
 The latest GEAR package can be found [here](https://github.com/gc5k/GEAR/releases/latest).
