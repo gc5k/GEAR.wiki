@@ -50,7 +50,7 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 
 **Citation:** 
 
-[_Euro J Hum Genet_, 2017, 25:137-146](http://www.nature.com/ejhg/journal/v25/n1/abs/ejhg2016106a.html), {[SummaryQC paper download](https://github.com/gc5k/Pub/blob/master/HE_EJHG/ReconsiliationGWAS.pdf)}
+[_Euro J Hum Genet_, 2017, 25:137-146](http://www.nature.com/ejhg/journal/v25/n1/abs/ejhg2016106a.html), {[SummaryQC paper download](https://github.com/gc5k/Pub/blob/master/MetaQC/MetaQC.pdf)}
 
 ***
 
