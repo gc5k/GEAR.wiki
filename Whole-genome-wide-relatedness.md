@@ -31,6 +31,8 @@ Generate genetic relationship matrix for dominance effects.
 
 ~~~~~~~~~~
 gear grm --bfile test --out test
+gear grm --bfile test --dom --out test
+
 gear grm --bfile test --chr 1 --out test
 gear grm --bfile test --chr 1 --maf 0.01 --out test
 gear grm --bfile test --adj-var --out test
