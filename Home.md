@@ -80,7 +80,7 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 * [Genome-wide relatedness: IBS for whole-genome data](https://github.com/gc5k/GEAR/wiki/Whole-genome-wide-relatedness)
 * [Locus statistics: allele frequency and variance](https://github.com/gc5k/GEAR/wiki/Locus-Statistics)
 * [DNA fingerprint: find overlapping samples](https://github.com/gc5k/GEAR/wiki/DNA-Fingerprint)
-
+* [F<sub>st</sub>: quantify population structure](https://github.com/gc5k/GEAR/wiki/Fst)
 ***
 
 **8. Data simulation**
