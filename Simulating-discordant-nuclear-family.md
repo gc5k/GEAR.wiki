@@ -6,6 +6,7 @@ This function generates nuclear families, which have two parents and two childre
 **Master option:** simufam
 
 **Options**
+
 --num-fam <arg>
 
 Specify the number of families. Short command is -f. 
