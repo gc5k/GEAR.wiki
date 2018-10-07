@@ -112,7 +112,10 @@ S3  0.10 0.50
 
 AT/GC loci will be left out if --keep-atgc is not on. Probably --keep-atgc should not be turned on otherwise the SNP coding on the same strand for each locus in both the discovery and the validation panels.
 
+**_Missing loci_** will be automated imputated with allele frequency that estimated from the available alleles.
+
 When --score option is not used, the sum of the dosage score for the reference allele will be calculated.  It is equivalent to set a score file with score of 1 for each SNP.  In addition, if wants to count the sum of the specified alleles, the user can make a score file, in which the column for the reference alleles specify the reference allele and the scores are all 1. *(Deprecated)*
+
 
 **Example**
 
