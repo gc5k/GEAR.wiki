@@ -13,9 +13,8 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 ***
 
 **0. Data management options**
-
 * [Data management options](https://github.com/gc5k/GEAR/wiki/Data-management-options)
-
+* [Naive imputation](https://github.com/gc5k/GEAR/wiki/impute)
 ****
 
 **1. EigenGWAS** 
