@@ -18,9 +18,13 @@ Specifies the chromosome for analysis.
 
 Specifies the threshold for minor allele frequency.
 
+--inbred
+
+If the data is based on selfing samples, such as _Arabidopsis_, it is suggested to switch this option on.
+
 --adj-var
 
-If the data is based on selfing samples, such as _Arabidopsis_, it is suggested to switch this option on. So, when this option is switched on, it uses the estimated variance rather than the expected (2pq).
+When this option is switched on, it uses the estimated variance of a locus to scale the genetic relationship matrix.
 
 --dom
 
@@ -35,7 +39,11 @@ gear grm --bfile test --dom --out test
 
 gear grm --bfile test --chr 1 --out test
 gear grm --bfile test --chr 1 --maf 0.01 --out test
+
+gear grm --bfile test --inbred --out test
+
 gear grm --bfile test --adj-var --out test
+
 ~~~~~~~~~~~
 Note: "gear" refers to "java -jar gear.jar"; you can specify the memory by "java -jar -Xmx1024M gear.jar".
 
