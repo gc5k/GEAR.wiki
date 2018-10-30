@@ -41,33 +41,13 @@ gwas2.txt
 
 ...
 
---qt-size <arg>
-
-Specify the file in which each line contains the sample size corresponding to rows in meta-batch.
-
-100
-
-200
-
-...
-
---cc-size <arg>
-
-Specify the file in which each line contains the numbers of cases and controls corresponding to each cohort in meta-batch, e.g.
-
-200 300
-
-1000 800
-
-...
-
 --key <args>
 
 Although summary statistic files have the columns required, their names may be different. For the field names specified as the example above, the option is "--key SNP CHR A1 A2 RAF". The first five parameters passed into --key should be in the order for SNP, CHR, A1, A2, and RAF.
 
 --chr
 
-Specify the chromosome for analysis. Otherwise will use all autosome.
+Specify the chromosome for analysis. Otherwise will use all autosomes.
 
 --beta
 
@@ -84,7 +64,7 @@ When this option is switched on, the palindromic loci are also used for analysis
 The HapMap example file can be [downloaded](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/metaPC.zip) here, and run the command below
 
 ~~~~~~~~~~~~
-java -jar gear.jar mpc --meta-batch meta-frq.txt --qt-size meta-size.txt --key SNP CHR A1 A2 RAF --out hapmap_22
+java -jar gear.jar mpc --meta-batch meta-frq.txt --key SNP CHR A1 A2 RAF --out hapmap_22
 ~~~~~~~~~~~~
 
 Given 25 cohorts for their chromosome 22 only, the meta-PCA visualization looks like below -- the three major ethnicity cohorts are highlighted  
