@@ -43,7 +43,7 @@ gwas2.txt
 
 --key <args>
 
-Although summary statistic files have the columns required, their names may be different. For the field names specified as the example above, the option is "--key SNP CHR A1 A2 RAF". The first five parameters passed into --key should be in the order for SNP, CHR, A1, A2, and RAF.
+Although summary statistic files have the columns required, their names may be different. For the field names specified as the example above, the option is "--key SNP CHR A1 A2 MAF". The first five parameters passed into --key should be in the order for SNP, CHR, A1, A2, and MAF.
 
 --chr
 
@@ -64,10 +64,16 @@ When this option is switched on, the palindromic loci are also used for analysis
 The HapMap example file can be [downloaded](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/metaPC.zip) here, and run the command below
 
 ~~~~~~~~~~~~
-java -jar gear.jar mpc --meta-batch meta-frq.txt --key SNP CHR A1 A2 RAF --out hapmap_22
+java -jar gear.jar mpc --meta-batch meta-frq.txt --key SNP CHR A1 A2 MAF --out hapmap_22
 ~~~~~~~~~~~~
 
-Given 25 cohorts for their chromosome 22 only, the meta-PCA visualization looks like below -- the three major ethnicity cohorts are highlighted  
+Given 25 cohorts for their chromosome 22 only, the meta-PCA visualization looks like below -- the three major ethnicity cohorts are highlighted.
+
+If the allele frequency is estimated by plink and the results are save in *.frq format, the command can be further simplified to
+
+~~~~~~~~~~~~
+java -jar gear.jar mpc --meta-batch meta-frq.txt --out hapmap_22
+~~~~~~~~~~~~
 
 ![HapMap_22](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/HapMapChr22.jpg)
 
