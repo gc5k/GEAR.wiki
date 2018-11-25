@@ -84,4 +84,12 @@ In "lamB"/"lambF" file, using "ChiExp" and "ChiObs" as x- and y-axis, respective
 ![Fig3_2](https://github.com/gc5k/Pub/blob/master/MetaQC/Fig3_2.png)
 **Heterogeneity inflates LambdaMeta (left), and overlapping samples deflates LambdaMeta (right).**
 
+****
+**Simulated examples**
+
+1. [No overlap samples between cohorts.](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/lam_zeroOverlap.zip) Summary statistics for a pair of cohorts, which has 200 subjects and 10000 loci, and no overlapping samples.
+
+2. [100 overlaps samples between cohorts.](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/lam_100Overlap.zip) Summary statistics for a pair of cohorts, which has 300 subjects and 10000 loci, and 100 samples are shared between two cohorts. 
+
+****
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
