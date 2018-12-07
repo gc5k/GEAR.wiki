@@ -128,7 +128,7 @@ gear profile --s scorefile.txt --mach-dosage test.mldose.gz --mach-info test.mli
 gear profile --s scorefile.txt --mach-dosage-batch dose.txt --mach-info-batch info.txt --out test
 gear profile --bfile test --out test (note: it counts the sum of the reference allele specified in mlinfor in MaCH output). *(Deprecated)*
 
-gear --bfile test --auto-flip-off --bfile test --out test *(Deprecated)*
+gear --bfile test --auto-flip-off --out test *(Deprecated)*
 ~~~~~~~~~~~~~~~
 
 
@@ -136,7 +136,7 @@ If loading score file in gzip format,
 
 
 ~~~~~~~~~~
-gear --bfile test --score-gz scorefile.gz --bfile test --out test
+gear --bfile test --score-gz scorefile.gz --out test
 ~~~~~~~~~~
 
 **Notes**
