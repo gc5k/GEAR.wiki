@@ -46,12 +46,13 @@ Contact: Guo-Bo Chen, chenguobo@gmail.com
 * [Meta-PCA for geographical inference for cohorts without genotype data](https://github.com/gc5k/GEAR/wiki/MetaPC)
 * [LambdaMeta for testing overlapping samples between cohorts](https://github.com/gc5k/GEAR/wiki/LambdaMeta)
 * [PPSR for pinpointing overlapping samples between cohorts](https://github.com/gc5k/GEAR/wiki/PPSR)
+* [Genome-wide meta-analysis](https://github.com/gc5k/GEAR/wiki/mGWAMA)
 
 ![EuroMap](https://github.com/gc5k/Pub/blob/master/MetaQC/smap.png)
 
 **Citation:** 
 
-[_Euro J Hum Genet_, 2017, 25:137-146](http://www.nature.com/ejhg/journal/v25/n1/abs/ejhg2016106a.html), {[SummaryQC paper download](https://github.com/gc5k/Pub/blob/master/MetaQC/MetaQC.pdf)}
+[_Euro J Hum Genet_, 2017, 25:137-146](http://www.nature.com/ejhg/journal/v25/n1/abs/ejhg2016106a.html), {[SumStat QC paper download](https://github.com/gc5k/Pub/blob/master/MetaQC/MetaQC.pdf)}
 
 ***
 
