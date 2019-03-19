@@ -11,11 +11,11 @@ Specify the number of markers for generating similarity scores between individua
 
 --low-cutoff/--l
 
-Specify the lower bounder for similarity cutoff. Only the similarity score lower than the given cutoff will be printed out.
+Specify the lower bounder for similarity cutoff. Only the similarity score higher than the given cutoff will be printed out.
 
 --high-cutoff/--h
 
-Specify the upper bounder for similarity cutoff. Only the similarity score lower higher than the given cutoff will be printed out.
+Specify the upper bounder for similarity cutoff. Only the similarity score lower than the given cutoff will be printed out.
 
 --extract
 
