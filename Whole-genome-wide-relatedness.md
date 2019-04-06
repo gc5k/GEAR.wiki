@@ -30,6 +30,10 @@ When this option is switched on, it uses the estimated variance of a locus to sc
 
 Generate genetic relationship matrix for dominance effects.
 
+--multi-thread 
+
+Specify the number of threads to run the analysis.
+
 
 **Examples**
 
