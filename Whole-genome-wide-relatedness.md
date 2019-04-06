@@ -22,18 +22,21 @@ Specifies the threshold for minor allele frequency.
 
 If the data is based on selfing samples, such as _Arabidopsis_, it is suggested to switch this option on.
 
---adj-var
-
-When this option is switched on, it uses the estimated variance of a locus to scale the genetic relationship matrix.
-
 --dom
 
 Generate genetic relationship matrix for dominance effects.
 
+--adj-var
+
+When this option is switched on, it uses the estimated variance of a locus to scale the genetic relationship matrix.
+
+--vandem
+
+When this option is switched on, it uses the expected variance of a locus to scale the genetic relationship matrix.
+
 --multi-thread 
 
 Specify the number of threads to run the analysis.
-
 
 **Examples**
 
