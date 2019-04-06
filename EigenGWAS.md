@@ -26,6 +26,10 @@ Specify the eigenvectors that are used from EigenGWAS analysis.
 
 If the population is inbred, such as Arabidopsis or rice, please switch this option on.
 
+--multi-thread 
+
+Specify the number of threads to run the analysis.
+
 **Examples**
 ~~~~~~
 java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --out TSI_CEU
