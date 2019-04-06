@@ -3,6 +3,12 @@ This function gives allele frequency and variance for each locus.
 
 **Master command:** locus
 
+**Options**
+
+--multi-thread
+
+Specify the number of threads to run the analysis.
+
 Example
 ~~~~~~~~~~
 gear locus --bfile test --out test
