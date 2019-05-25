@@ -51,6 +51,8 @@ gear grm --bfile test --inbred --out test
 
 gear grm --bfile test --adj-var --out test
 
+gear grm --bfile test --adj-var --multi-thread 4 --out test
+
 ~~~~~~~~~~~
 Note: "gear" refers to "java -jar gear.jar"; you can specify the memory by "java -jar -Xmx1024M gear.jar".
 
