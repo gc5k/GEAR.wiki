@@ -129,6 +129,8 @@ Recent natural selection causes adaptive evolution of an avian polygenic trait, 
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
 
 Social and spatial effects on genetic variation between foraging flocks in a wild bird population, [**_Molecular Ecology_**, 2017, 26:5807-19](http://onlinelibrary.wiley.com/doi/10.1111/mec.14291/full)
+
+Identifying loci with breeding potential across temperate and tropical adaptation via EigenGWAS and EnvGWAS, [**_Molecular Ecology_**, 2019, 28:3544-60](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.15169)
 ************
 
 3. **Breeding**
