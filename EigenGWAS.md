@@ -34,6 +34,8 @@ Specify the number of threads to run the analysis.
 ~~~~~~
 java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --out TSI_CEU
 java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --out arab 
+java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --multi-thread 4 --out arab 
+
 ~~~~~~
 
 In addition, EigenGWAS supports data management options ([the full list of data management option for GEAR can be found here](https://github.com/gc5k/GEAR/wiki/Data-management-options)). See examples below.
@@ -135,7 +137,11 @@ Identifying loci with breeding potential across temperate and tropical adaptatio
 
 3. **Breeding**
 
-Identifying genetic differences between dongxiang blue-shelled and white leghorn chickens using sequencing data, [**_G3_**, 2018, 8:469-76](http://www.g3journal.org/content/8/2/469)
+Genome-wide variation patterns between landraces and cultivars uncover divergent selection during modern wheat breeding, [**_Theor&Appl Genet_**, 2019, 132:2509–2523](https://link.springer.com/article/10.1007/s00122-019-03367-4)
+
+Genome-Wide Analyses Reveal Footprints of Divergent Selection and Drought Adaptive Traits in Synthetic-Derived Wheats, [**_G3_**, 2019, 9:1957-73](https://www.g3journal.org/content/9/6/1957.abstract)
+
+Identifying genetic differences between Dongxiang blue-shelled and white leghorn chickens using sequencing data, [**_G3_**, 2018, 8:469-76](http://www.g3journal.org/content/8/2/469)
 
 Comparison of genetic diversity between Chinese and American soybean (Glycine max (L.)) accessions revealed by high-density SNPs, [**_Front Plant Sci_**, 2017, 8:2014](https://www.frontiersin.org/articles/10.3389/fpls.2017.02014/full)
 
@@ -144,6 +150,10 @@ Genome-wide association study for plant height and grain yield in rice under con
 
 4. **Human genetics**
 
+Signatures of negative selection in the genetic architecture of human complex traits, [**_Nat Genet_**, 2018, 50:746-53](https://www.ncbi.nlm.nih.gov/pubmed/29662166)
+
+Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Current Opinion in Genetics & Development_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
+
 Using information of relatives in genomic prediction to apply effective stratified medicine, [**_Sci Reports_**, 2017, 7:42091](https://www.nature.com/articles/srep42091)
 
 Inference on the genetic basis of eye and skin color in an admixed population via Bayesian linear mixed models, [**_Genetics_**, 2017, 206:1113-25](http://www.genetics.org/content/206/2/1113)
@@ -151,6 +161,7 @@ Inference on the genetic basis of eye and skin color in an admixed population vi
 Ancestors’ dietary patterns and environments could drive positive selection in genes involved in micronutrient metabolism—the case of cofactor transporters, [_**Genes and Nutrition**_, 2017, 12:28](https://genesandnutrition.biomedcentral.com/articles/10.1186/s12263-017-0579-x)
 
 Fast principal components analysis reveals independent evolution of _ADH1B_ gene in Europe and East Asia, [**_Am J Hum Genet_**, 2016, 98:456-72](https://linkinghub.elsevier.com/retrieve/pii/S0002-9297(16)00003-3)
+
 
 **************
 The latest GEAR package can be found [here](https://github.com/gc5k/GEAR/releases/latest).
