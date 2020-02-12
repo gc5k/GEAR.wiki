@@ -2,6 +2,9 @@
 ![LambdaMeta](https://github.com/gc5k/Pub/blob/master/MetaQC/lambdaMeta.png)
 
 **LambdaMeta for detecting overlapping samples between cohorts**
+
+Working examples are included at the bottom of the page.
+
 ****
 
 This function evaluates the quality of summary statistics. It can calculate LambdaMeta for a pair of summary statistics from genetic effects. Under the null hypothesis, LambdaMeta = 1 when the pair of cohorts is completely independent and shows no biological difference, such as different genetic architecture, or technical difference, such as different analysis protocols. When there are overlapping samples, LambdaMeta < 1; when there are biological/technical differences, LambdaMeta > 1.
@@ -85,11 +88,12 @@ In "lamB"/"lambF" file, using "ChiExp" and "ChiObs" as x- and y-axis, respective
 **Heterogeneity inflates LambdaMeta (left), and overlapping samples deflates LambdaMeta (right).**
 
 ****
-**Simulated examples**
 
-1. [No overlap samples between cohorts.](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/lam_zeroOverlap.zip) Summary statistics for a pair of cohorts, which has 200 subjects and 10000 loci, and no overlapping samples.
+**Working examples**
 
-2. [100 overlaps samples between cohorts.](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/lam_100Overlap.zip) Summary statistics for a pair of cohorts, which has 300 subjects and 10000 loci, and 100 samples are shared between two cohorts. 
+1. [No overlap samples between cohorts](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/lam_zeroOverlap.zip) Summary statistics for a pair of cohorts, which has 200 subjects and 10000 loci but no overlapping samples.
+
+2. [100 overlaps samples between cohorts](https://github.com/gc5k/Pub/blob/master/MetaQC/SupData/lam_100Overlap.zip) Summary statistics for a pair of cohorts, which has 300 subjects and 10000 loci and 100 samples are shared between two cohorts. 
 
 ****
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
