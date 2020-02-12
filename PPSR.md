@@ -99,9 +99,9 @@ gear mwscore --bfile set2 --encode mw.encode --refallele refFreq.txt --out set2
 gear mw --set1 set1.profile --set2 set2.profile --encode mw.encode --out overlap
 ~~~~~
 
-The final result is saved in overlap.mw, which includes the (10) pairs of possible overlapping samples. The detailed annotation of the overlap.mw is as below
+The final result is saved in overlap.mw, which includes the (10) pairs of possible overlapping samples. The detailed annotation of the overlap.mw is as below. Of note, for S.E, as the regression coefficient is 1, there is no residual left and s.e. becomes zero.
 
-| Family ID1 | Individual ID1 | Family ID2 | Individual ID2 | Regression Coefficient | S.E. for RegCo| K |
+| Family ID1 (set1) | Individual ID1 (set1) | Family ID2 (set2) | Individual ID2 (set 2)| Regression Coefficient | S.E. for RegCo| K |
 |-------------|-------------|-------------|-------------|-------------|-------------|-------------|
 | Fsample_0_3  |   1  |     sample_0_3  |    1  |     1.0  |   0.0  |   32 |
 | Fsample_1_3  |   1  |     sample_1_3  |    1  |     1.0  |   0.0  |   32 |
@@ -114,7 +114,7 @@ The final result is saved in overlap.mw, which includes the (10) pairs of possib
 | Fsample_8_3  |   1  |     sample_8_3  |    1  |     1.0  |   0.0  |   32 |
 | Fsample_9_3  |   1  |     sample_9_3  |    1  |     1.0  |   0.0  |   32 |
 
-Or, if you are only interested in seeing all comparsion, the last command can be modified to
+Or, if you are only interested in seeing all comparisons, the last commandline can be modified to
 
 ~~~~~
 gear mwpower --reg 0.95 --alpha 0.01 --beta 0.05 --test 12100 --out mw
@@ -123,6 +123,6 @@ gear mwscore --bfile set2 --encode mw.encode --refallele refFreq.txt --out set2
 gear mw --set1 set1.profile --set2 set2.profile --encode mw.encode --out overlap --verbose
 ~~~~~
 
-You will see all possible 12100 comparisons.
+You will see all possible 12100 comparisons, the format of which is as tabulated above.
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
