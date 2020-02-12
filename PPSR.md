@@ -90,7 +90,7 @@ gear mw --set1 set1.profile --set2 set2.profile --encode mw.encode --out overlap
 
 It has two cohorts (set1.* and set2.*), each of which has 110 individuals and has 10000 snp markers. Between the two files, 10 individuals are identical.
 
-The script (ppsr_demo.txt) reads as below
+The script (ppsr_demo.txt) reads as below. As 110*110=12100, so "--test" is specified to 12100.
 
 ~~~~~
 gear mwpower --reg 0.95 --alpha 0.01 --beta 0.05 --test 12100 --out mw
@@ -101,8 +101,8 @@ gear mw --set1 set1.profile --set2 set2.profile --encode mw.encode --out overlap
 
 The final result is saved in overlap.mw, which includes the (10) pairs of possible overlapping samples. The detailed annotation of the overlap.mw is as below
 
-| Family ID1 | Individual ID1 | Family ID2 | Individual ID2 | Regression coefficient | sd | K |
-|---------|---|---|---|---|---|---|
+| Family ID1 | Individual ID1 | Family ID2 | Individual ID2 | Regression Coefficient | S.E. for RegCo| K |
+|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
 | Fsample_0_3  |   1  |     sample_0_3  |    1  |     1.0  |   0.0  |   32 |
 | Fsample_1_3  |   1  |     sample_1_3  |    1  |     1.0  |   0.0  |   32 |
 | Fsample_2_3  |   1  |     sample_2_3  |    1  |     1.0  |   0.0  |   32 |
@@ -122,5 +122,7 @@ gear mwscore --bfile set1 --encode mw.encode --refallele refFreq.txt --out set1
 gear mwscore --bfile set2 --encode mw.encode --refallele refFreq.txt --out set2
 gear mw --set1 set1.profile --set2 set2.profile --encode mw.encode --out overlap --verbose
 ~~~~~
+
+You will see all possible 12100 comparisons.
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
