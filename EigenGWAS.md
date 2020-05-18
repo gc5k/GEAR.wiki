@@ -128,6 +128,8 @@ Recent natural selection causes adaptive evolution of an avian polygenic trait, 
 ****************************
 2. **Ecology**
 
+Variation among 532 genomes unveils the origin and evolutionary history of a global insect herbivore, [**_Nature Communication_**, 2020, 2321](https://www.nature.com/articles/s41467-020-16178-9#author-information)
+
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
 
 Social and spatial effects on genetic variation between foraging flocks in a wild bird population, [**_Molecular Ecology_**, 2017, 26:5807-19](http://onlinelibrary.wiley.com/doi/10.1111/mec.14291/full)
