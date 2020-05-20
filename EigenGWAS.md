@@ -139,6 +139,8 @@ Identifying loci with breeding potential across temperate and tropical adaptatio
 
 3. **Breeding**
 
+Discovery of selection‐driven genetic differences of Duroc, Landrace, and Yorkshire pig breeds by EigenGWAS and Fst analyses, [**_Animal Genetics_**, 2020](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.12946)
+
 Genome-wide variation patterns between landraces and cultivars uncover divergent selection during modern wheat breeding, [**_Theor&Appl Genet_**, 2019, 132:2509–2523](https://link.springer.com/article/10.1007/s00122-019-03367-4)
 
 Genome-Wide Analyses Reveal Footprints of Divergent Selection and Drought Adaptive Traits in Synthetic-Derived Wheats, [**_G3_**, 2019, 9:1957-73](https://www.g3journal.org/content/9/6/1957.abstract)
