@@ -35,7 +35,6 @@ Specify the number of threads to run the analysis.
 java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --out TSI_CEU
 java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --out arab 
 java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --multi-thread 4 --out arab 
-
 ~~~~~~
 
 In addition, EigenGWAS supports data management options ([the full list of data management option for GEAR can be found here](https://github.com/gc5k/GEAR/wiki/Data-management-options)). See examples below.
@@ -139,7 +138,7 @@ Identifying loci with breeding potential across temperate and tropical adaptatio
 
 3. **Breeding**
 
-Discovery of selection‐driven genetic differences of Duroc, Landrace, and Yorkshire pig breeds by EigenGWAS and Fst analyses, [**_Animal Genetics_**, 2020](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.12946)
+Discovery of selection‐driven genetic differences of Duroc, Landrace, and Yorkshire pig breeds by EigenGWAS and F<sub>st</sub> analyses, [**_Animal Genetics_**, 2020](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.12946)
 
 Genome-wide variation patterns between landraces and cultivars uncover divergent selection during modern wheat breeding, [**_Theor&Appl Genet_**, 2019, 132:2509–2523](https://link.springer.com/article/10.1007/s00122-019-03367-4)
 
