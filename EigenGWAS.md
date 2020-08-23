@@ -1,6 +1,6 @@
 **EigenGWAS is designed to find ancestry informative markers (AIM) and loci under selection. The phenotype of eigenGWAS is an eigenvector generated from gwas data.**
 
-**Citation:** Chen, G.B., S.H. Lee, ZX Zhu, B Benyamin, MM Robinson, EigenGWAS: finding loci under selection through genome-wide association studies of eigenvectors in structured populations, [_Heredity_, 2016, 117:51-61](http://www.nature.com/hdy/journal/v117/n1/abs/hdy201625a.html)
+**Citation:** Chen, G.B., S.H. Lee, ZX Zhu, B Benyamin, MM Robinson, EigenGWAS: finding loci under selection through genome-wide association studies of eigenvectors in structured populations, [_Heredity_, 2016, 117:51-61](https://www.nature.com/articles/hdy201625)
 
 
 Demon can be downloaded from [HERE@dropbox](https://www.dropbox.com/sh/7fbp5qn0t1ia0ol/AAALkBZbNsxb_MOXgYUY_qlra?dl=0), if not available in China, please try [THERE@JianguoCloud](https://www.jianguoyun.com/p/Da5QS7sQ6srwBRjesxE).
