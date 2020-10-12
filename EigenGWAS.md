@@ -120,6 +120,8 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 *****************
 1. **Evolution**
 
+Whole‐genome SNP markers reveal conservation status, signatures of selection, and introgression in Chinese Laiwu pigs, [**_Evolutionary Applications_**, 2020](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.13124)
+
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
 
 Recent natural selection causes adaptive evolution of an avian polygenic trait, [**_Science_**, 2017, 358:365-8](http://science.sciencemag.org/content/358/6361/365)
