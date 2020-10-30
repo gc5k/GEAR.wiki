@@ -120,6 +120,8 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 *****************
 1. **Evolution**
 
+Genome-wide analyses reveal footprints of divergent selection and popping-related traits in CIMMYT's maize inbred lines, [**_J Exp Botany_**, 2020](https://doi.org/10.1093/jxb/eraa480)
+
 Whole‐genome SNP markers reveal conservation status, signatures of selection, and introgression in Chinese Laiwu pigs, [**_Evolutionary Applications_**, 2020](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.13124)
 
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
@@ -127,6 +129,7 @@ Genomic associations with bill length and disease reveal drift and selection acr
 Recent natural selection causes adaptive evolution of an avian polygenic trait, [**_Science_**, 2017, 358:365-8](http://science.sciencemag.org/content/358/6361/365)
 
 ****************************
+
 2. **Ecology**
 
 Variation among 532 genomes unveils the origin and evolutionary history of a global insect herbivore, [**_Nature Communication_**, 2020, 2321](https://www.nature.com/articles/s41467-020-16178-9#author-information)
@@ -136,9 +139,12 @@ A sex-linked supergene controls sperm morphology and swimming speed in a songbir
 Social and spatial effects on genetic variation between foraging flocks in a wild bird population, [**_Molecular Ecology_**, 2017, 26:5807-19](http://onlinelibrary.wiley.com/doi/10.1111/mec.14291/full)
 
 Identifying loci with breeding potential across temperate and tropical adaptation via EigenGWAS and EnvGWAS, [**_Molecular Ecology_**, 2019, 28:3544-60](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.15169)
+
 ************
 
 3. **Breeding**
+
+Characterization of Genetic Diversity and Genome-Wide Association Mapping of Three Agronomic Traits in Qingke Barley (Hordeum Vulgare L.) in the Qinghai-Tibet Plateau, [**_Front Genet_**, 11:638](https://doi.org/10.3389/fgene.2020.00638)
 
 Discovery of selection‐driven genetic differences of Duroc, Landrace, and Yorkshire pig breeds by EigenGWAS and F<sub>st</sub> analyses, [**_Animal Genetics_**, 2020, 51:531-40](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.12946)
 
@@ -151,6 +157,8 @@ Identifying genetic differences between Dongxiang blue-shelled and white leghorn
 Comparison of genetic diversity between Chinese and American soybean (Glycine max (L.)) accessions revealed by high-density SNPs, [**_Front Plant Sci_**, 2017, 8:2014](https://www.frontiersin.org/articles/10.3389/fpls.2017.02014/full)
 
 Genome-wide association study for plant height and grain yield in rice under contrasting moisture regimes, [**_Front Plant Sci_**, 2016, 7:1801](https://www.frontiersin.org/articles/10.3389/fpls.2016.01801/full)
+
+
 ***************
 
 4. **Human genetics**
