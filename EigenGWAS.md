@@ -120,6 +120,8 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 *****************
 1. **Evolution**
 
+Whole-genome resequencing provides insights into the evolution and divergence of the native domestic yaks of the Qinghai–Tibet Plateau, [**_BMC Evolutionary Biology_**, 2020, 137](https://doi.org/10.1186/s12862-020-01702-8)
+
 Genome-wide analyses reveal footprints of divergent selection and popping-related traits in CIMMYT's maize inbred lines, [**_J Exp Botany_**, 2020](https://doi.org/10.1093/jxb/eraa480)
 
 Whole‐genome SNP markers reveal conservation status, signatures of selection, and introgression in Chinese Laiwu pigs, [**_Evolutionary Applications_**, 2020](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.13124)
