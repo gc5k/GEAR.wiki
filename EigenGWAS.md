@@ -148,6 +148,8 @@ Identifying loci with breeding potential across temperate and tropical adaptatio
 
 3. **Breeding**
 
+Trends of genetic changes uncovered by Env- and Eigen-GWAS in wheat and barley [**_bioRxiv_**, 2020, doi.org/10.1101/2020.11.27.400333](https://www.biorxiv.org/content/10.1101/2020.11.27.400333v1.full)
+
 Characterization of genetic diversity and genome-wide association mapping of three agronomic traits in Qingke barley (Hordeum Vulgare L.) in the Qinghai-Tibet Plateau, [**_Front Genet_**, 11:638](https://doi.org/10.3389/fgene.2020.00638)
 
 Discovery of selection‐driven genetic differences of Duroc, Landrace, and Yorkshire pig breeds by EigenGWAS and F<sub>st</sub> analyses, [**_Animal Genetics_**, 2020, 51:531-40](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.12946)
