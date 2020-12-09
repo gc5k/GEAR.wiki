@@ -148,13 +148,15 @@ Identifying loci with breeding potential across temperate and tropical adaptatio
 
 3. **Breeding**
 
+Whole genome variants across 57 pig breeds enable comprehensive identification of genetic signatures that underlie breed features [**_J Anim Sci  Biotech_**, 2020, 11:115](https://jasbsci.biomedcentral.com/articles/10.1186/s40104-020-00520-8)
+
 Trends of genetic changes uncovered by Env- and Eigen-GWAS in wheat and barley [**_bioRxiv_**, 2020, doi.org/10.1101/2020.11.27.400333](https://www.biorxiv.org/content/10.1101/2020.11.27.400333v1.full)
 
 Characterization of genetic diversity and genome-wide association mapping of three agronomic traits in Qingke barley (Hordeum Vulgare L.) in the Qinghai-Tibet Plateau, [**_Front Genet_**, 11:638](https://doi.org/10.3389/fgene.2020.00638)
 
 Discovery of selection‐driven genetic differences of Duroc, Landrace, and Yorkshire pig breeds by EigenGWAS and F<sub>st</sub> analyses, [**_Animal Genetics_**, 2020, 51:531-40](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.12946)
 
-Genome-wide variation patterns between landraces and cultivars uncover divergent selection during modern wheat breeding, [**_Theor&Appl Genet_**, 2019, 132:2509–23](https://link.springer.com/article/10.1007/s00122-019-03367-4)
+Genome-wide variation patterns between landraces and cultivars uncover divergent selection during modern wheat breeding, [**_Theor Appl Genet_**, 2019, 132:2509–23](https://link.springer.com/article/10.1007/s00122-019-03367-4)
 
 Genome-Wide Analyses Reveal Footprints of Divergent Selection and Drought Adaptive Traits in Synthetic-Derived Wheats, [**_G3_**, 2019, 9:1957-73](https://www.g3journal.org/content/9/6/1957.abstract)
 
@@ -171,11 +173,11 @@ Genome-wide association study for plant height and grain yield in rice under con
 
 Signatures of negative selection in the genetic architecture of human complex traits, [**_Nat Genet_**, 2018, 50:746-53](https://www.ncbi.nlm.nih.gov/pubmed/29662166)
 
-Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Current Opinion in Genetics & Development_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
+Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
 
 Using information of relatives in genomic prediction to apply effective stratified medicine, [**_Sci Reports_**, 2017, 7:42091](https://www.nature.com/articles/srep42091)
 
-Inference on the genetic basis of eye and skin color in an admixed population via Bayesian linear mixed models, [**_Genetics_**, 2017, 206:1113-25](http://www.genetics.org/content/206/2/1113)
+Inference on the genetic basis of eye and skin color in an admixed population via Bayesian linear mixed models, [**_Genet_**, 2017, 206:1113-25](http://www.genetics.org/content/206/2/1113)
 
 Ancestors’ dietary patterns and environments could drive positive selection in genes involved in micronutrient metabolism—the case of cofactor transporters, [_**Genes and Nutrition**_, 2017, 12:28](https://genesandnutrition.biomedcentral.com/articles/10.1186/s12263-017-0579-x)
 
