@@ -122,11 +122,11 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 
 The sockeye salmon genome, transcriptome, and analyses identifying population defining regions of the genome, [**_PLOS ONE_**, 2020, 15(10):e0240935](https://doi.org/10.1371/journal.pone.0240935)
 
-Whole-genome resequencing provides insights into the evolution and divergence of the native domestic yaks of the Qinghai–Tibet Plateau, [**_BMC Evolutionary Biology_**, 2020, 137](https://doi.org/10.1186/s12862-020-01702-8)
+Whole-genome resequencing provides insights into the evolution and divergence of the native domestic yaks of the Qinghai–Tibet Plateau, [**_BMC Evolutionary Biology_**, 2020, 20:137](https://bmcecolevol.biomedcentral.com/articles/10.1186/s12862-020-01702-8)
 
-Genome-wide analyses reveal footprints of divergent selection and popping-related traits in CIMMYT's maize inbred lines, [**_Journal Experimental Botany_**, 2020](https://doi.org/10.1093/jxb/eraa480)
+Genome-wide analyses reveal footprints of divergent selection and popping-related traits in CIMMYT's maize inbred lines, [**_Journal Experimental Botany_**, 2021, 74:1307-20](https://doi.org/10.1093/jxb/eraa480)
 
-Whole‐genome SNP markers reveal conservation status, signatures of selection, and introgression in Chinese Laiwu pigs, [**_Evolutionary Applications_**, 2020](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.13124)
+Whole‐genome SNP markers reveal conservation status, signatures of selection, and introgression in Chinese Laiwu pigs, [**_Evolutionary Applications_**, 2021, 14:383-98](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.13124)
 
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
 
@@ -147,6 +147,8 @@ Identifying loci with breeding potential across temperate and tropical adaptatio
 ************
 
 3. **Breeding**
+
+Identifying the unique characteristics of the Chinese indigenous pig breeds in the Yangtze River Delta region for precise conservation[**_BMC Genomics_**, 2021, 22:151](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-021-07476-7)
 
 Whole genome variants across 57 pig breeds enable comprehensive identification of genetic signatures that underlie breed features [**_J Anim Sci  Biotech_**, 2020, 11:115](https://jasbsci.biomedcentral.com/articles/10.1186/s40104-020-00520-8)
 
