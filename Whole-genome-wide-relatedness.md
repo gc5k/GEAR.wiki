@@ -34,7 +34,7 @@ When this option is switched on, it uses the estimated variance of a locus to sc
 
 When this option is switched on, it uses the expected variance of a locus to scale the genetic relationship matrix.
 
---multi-thread 
+--thread-num 
 
 Specify the number of threads to run the analysis.
 
@@ -51,7 +51,7 @@ gear grm --bfile test --inbred --out test
 
 gear grm --bfile test --adj-var --out test
 
-gear grm --bfile test --adj-var --multi-thread 4 --out test
+gear grm --bfile test --adj-var --thread-num 4 --out test
 
 ~~~~~~~~~~~
 Note: "gear" refers to "java -jar gear.jar"; you can specify the memory by "java -jar -Xmx1024M gear.jar".
