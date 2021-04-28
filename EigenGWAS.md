@@ -26,7 +26,7 @@ Specify the eigenvectors that are used from EigenGWAS analysis.
 
 If the population is inbred, such as Arabidopsis or rice, please switch this option on.
 
---multi-thread 
+--thread-num 
 
 Specify the number of threads to run the analysis.
 
@@ -34,7 +34,7 @@ Specify the number of threads to run the analysis.
 ~~~~~~
 java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --out TSI_CEU
 java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --out arab 
-java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --multi-thread 4 --out arab 
+java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --thread-num 4 --out arab 
 ~~~~~~
 
 In addition, EigenGWAS supports data management options ([the full list of data management option for GEAR can be found here](https://github.com/gc5k/GEAR/wiki/Data-management-options)). See examples below.
