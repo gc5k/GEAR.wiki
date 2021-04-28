@@ -120,6 +120,8 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 *****************
 1. **Evolution**
 
+Labelling Selective Sweeps Used in Durum Wheat Breeding from a Diverse and Structured Panel of Landraces and Cultivars, [**_Biology_**, 2021, 10:258](https://doi.org/10.3390/biology10040258)
+
 The sockeye salmon genome, transcriptome, and analyses identifying population defining regions of the genome, [**_PLOS ONE_**, 2020, 15(10):e0240935](https://doi.org/10.1371/journal.pone.0240935)
 
 Whole-genome resequencing provides insights into the evolution and divergence of the native domestic yaks of the Qinghai–Tibet Plateau, [**_BMC Evolutionary Biology_**, 2020, 20:137](https://bmcecolevol.biomedcentral.com/articles/10.1186/s12862-020-01702-8)
