@@ -5,7 +5,9 @@
 
 Demon can be downloaded from [HERE@dropbox](https://www.dropbox.com/sh/7fbp5qn0t1ia0ol/AAALkBZbNsxb_MOXgYUY_qlra?dl=0), if not available in China, please try [THERE@JianguoCloud](https://www.jianguoyun.com/p/Da5QS7sQ6srwBRjesxE).
 
-The latest GEAR can be downloaded [**HERE!**](https://github.com/gc5k/GEAR/releases/latest)
+The latest EigenGWAS in GEAR can be downloaded [**HERE!**](https://github.com/gc5k/GEAR/releases/latest)
+
+An new visualized implementation of **EigenGWAS**, published in [**_Mol Ecol Res_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370), can be found at [**eigengwas.com**](https://www.EigenGWAS.com).
 
 ***
 
@@ -119,6 +121,8 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 
 *****************
 1. **Evolution**
+
+EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
 
 Labelling Selective Sweeps Used in Durum Wheat Breeding from a Diverse and Structured Panel of Landraces and Cultivars, [**_Biology_**, 2021, 10:258](https://doi.org/10.3390/biology10040258)
 
