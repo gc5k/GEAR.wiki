@@ -41,7 +41,7 @@ java -jar gear.jar eigengwas --bfile Arab --inbred --ev 2 --thread-num 4 --out a
 
 In addition, EigenGWAS supports data management options ([the full list of data management option for GEAR can be found here](https://github.com/gc5k/GEAR/wiki/Data-management-options)). See examples below.
 
-**Example with data option for SNP selection**
+**Examples of EigenGWAS with data options for SNP selection**
 ~~~~~~
 #chromosome selection
 java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --chr 1 4-6 --out TSI_CEU
@@ -56,7 +56,7 @@ java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --extract snp_list1.txt --ou
 java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --exclude snp_list2.txt --out TSI_CEU
 ~~~~~~
 
-**Example with data option for sample selection**
+**Examples of EigenGWAS with data option for sample selection**
 ~~~~~~
 #individual selection
 java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --keep ind_keep.txt --out TSI_CEU
@@ -67,7 +67,7 @@ java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --keep-fam fam_keep.txt --ou
 java -jar gear.jar eigengwas --bfile TSI_CEU --ev 2 --remove-fam fam_rem.txt --out TSI_CEU
 ~~~~~~
 
-Of course, individual and SNP selection can be combined together.
+Of course, individuals and SNP selection can be combined together.
 
 **Example with data option for SNP selection**
 ~~~~~~
