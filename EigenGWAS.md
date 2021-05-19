@@ -1,11 +1,11 @@
-**EigenGWAS is designed to find ancestry informative markers (AIM) and loci under selection. The phenotype of eigenGWAS is an eigenvector generated from gwas data.**
+**EigenGWAS is designed to find ancestry informative markers (AIM) and loci under selection**.
 
 **Citation:** Chen, G.B., S.H. Lee, ZX Zhu, B Benyamin, MM Robinson, EigenGWAS: finding loci under selection through genome-wide association studies of eigenvectors in structured populations, [_Heredity_, 2016, 117:51-61](https://www.nature.com/articles/hdy201625)
 
+The latest EigenGWAS in GEAR can be downloaded [**HERE**](https://github.com/gc5k/GEAR/releases/latest).
 
 Demon can be downloaded from [HERE@dropbox](https://www.dropbox.com/sh/7fbp5qn0t1ia0ol/AAALkBZbNsxb_MOXgYUY_qlra?dl=0), if not available in China, please try [THERE@JianguoCloud](https://www.jianguoyun.com/p/Da5QS7sQ6srwBRjesxE).
 
-The latest EigenGWAS in GEAR can be downloaded [**HERE!**](https://github.com/gc5k/GEAR/releases/latest)
 
 An new visualized implementation of **EigenGWAS**, published in [**_Mol Ecol Res_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370), can be found at [**eigengwas.com**](https://www.EigenGWAS.com).
 
@@ -193,7 +193,5 @@ Fast principal components analysis reveals independent evolution of _ADH1B_ gene
 
 
 **************
-The latest GEAR package can be found [here](https://github.com/gc5k/GEAR/releases/latest).
-
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
