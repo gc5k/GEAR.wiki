@@ -122,8 +122,6 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 *****************
 1. **Evolution**
 
-EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
-
 Labelling Selective Sweeps Used in Durum Wheat Breeding from a Diverse and Structured Panel of Landraces and Cultivars, [**_Biology_**, 2021, 10:258](https://doi.org/10.3390/biology10040258)
 
 The sockeye salmon genome, transcriptome, and analyses identifying population defining regions of the genome, [**_PLOS ONE_**, 2020, 15(10):e0240935](https://doi.org/10.1371/journal.pone.0240935)
@@ -142,6 +140,8 @@ Recent natural selection causes adaptive evolution of an avian polygenic trait, 
 
 2. **Ecology**
 
+EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
+
 Variation among 532 genomes unveils the origin and evolutionary history of a global insect herbivore, [**_Nature Communication_**, 2020, 2321](https://www.nature.com/articles/s41467-020-16178-9#author-information)
 
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
@@ -154,11 +154,11 @@ Identifying loci with breeding potential across temperate and tropical adaptatio
 
 3. **Breeding**
 
-Identifying the unique characteristics of the Chinese indigenous pig breeds in the Yangtze River Delta region for precise conservation[**_BMC Genomics_**, 2021, 22:151](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-021-07476-7)
+Identifying the unique characteristics of the Chinese indigenous pig breeds in the Yangtze River Delta region for precise conservation, [**_BMC Genomics_**, 2021, 22:151](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-021-07476-7)
 
-Whole genome variants across 57 pig breeds enable comprehensive identification of genetic signatures that underlie breed features [**_J Anim Sci  Biotech_**, 2020, 11:115](https://jasbsci.biomedcentral.com/articles/10.1186/s40104-020-00520-8)
+Whole genome variants across 57 pig breeds enable comprehensive identification of genetic signatures that underlie breed features, [**_J Anim Sci  Biotech_**, 2020, 11:115](https://jasbsci.biomedcentral.com/articles/10.1186/s40104-020-00520-8)
 
-Trends of genetic changes uncovered by Env- and Eigen-GWAS in wheat and barley [**_bioRxiv_**, 2020, doi.org/10.1101/2020.11.27.400333](https://www.biorxiv.org/content/10.1101/2020.11.27.400333v1.full)
+Trends of genetic changes uncovered by Env- and Eigen-GWAS in wheat and barley, [**_bioRxiv_**, 2020, doi.org/10.1101/2020.11.27.400333](https://www.biorxiv.org/content/10.1101/2020.11.27.400333v1.full)
 
 Characterization of genetic diversity and genome-wide association mapping of three agronomic traits in Qingke barley (Hordeum Vulgare L.) in the Qinghai-Tibet Plateau, [**_Front Genet_**, 11:638](https://doi.org/10.3389/fgene.2020.00638)
 
