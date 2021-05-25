@@ -105,7 +105,7 @@ DNA methylation in Arabidopsis has a genetic basis and shows evidence of local a
 
 Mixed Model with Correction for Case-Control Ascertainment Increases Association Power, [Am J Hum Genet, 2015, 96:720-730](https://doi.org/10.1016/j.ajhg.2015.03.004)
 
-Disease and Polygenic Architecture: Avoid Trio Design and Appropriately Account for Unscreened Control Subjects for Common Disease, [Am H Hum Genet, 2016, 98:382-391](https://doi.org/10.1016/j.ajhg.2015.12.017)
+Disease and Polygenic Architecture: Avoid Trio Design and Appropriately Account for Unscreened Control Subjects for Common Disease, [Am J Hum Genet, 2016, 98:382-391](https://doi.org/10.1016/j.ajhg.2015.12.017)
 
 An efficient method to handle the ‘large p, small n’ problem for genomewide association studies using Haseman–Elston regression, [J Genetics, 2016, 95:847-852](https://doi.org/10.1007/s12041-016-0705-3)
 
