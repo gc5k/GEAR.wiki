@@ -122,6 +122,8 @@ At the bottom panel, is the correlation between chi-sq test statistic for each m
 *****************
 1. **Evolution**
 
+Identification of genes associated with litter size combining genomic approaches in Luzhong mutton sheep, [**_Animal Genetics_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.13078)
+
 Labelling Selective Sweeps Used in Durum Wheat Breeding from a Diverse and Structured Panel of Landraces and Cultivars, [**_Biology_**, 2021, 10:258](https://doi.org/10.3390/biology10040258)
 
 The sockeye salmon genome, transcriptome, and analyses identifying population defining regions of the genome, [**_PLOS ONE_**, 2020, 15(10):e0240935](https://doi.org/10.1371/journal.pone.0240935)
