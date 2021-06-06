@@ -106,21 +106,34 @@ In the output file TSI_CEU.egwas, it contains fields
 | Freq<sub>2</sub> | Frequency of the reference allele in subgroup 2|
 | F<sub>st</sub> | F<sub>st</sub> between group 1 and group 2|
 
-Plot the result for HapMap CEU vs TSI cohorts
+The EigenGWAS results for HapMap CEU vs TSI cohorts
 ![CEU_TSI](https://github.com/gc5k/Pub/blob/master/EigenGWAS/GWAS_FST.jpeg)
 
-At the top panel,  on Chr 2 the peak is _LCT_ (lactase persistence locus), and on Chr 15 is _HERC2_, _p_-value without GC correction.
+**The top panel**:  on Chr 2 the peak is _LCT_ (lactase persistence locus), and on Chr 15 is _HERC2_, _p_-value without GC correction.
 
-At the middle panel, _p_-values with GC correction (P<sub>GC</sub>), in other words with adjustment of genetic drift. 
+**The middle panel**: _p_-values with GC correction (P<sub>GC</sub>), in other words with adjustment of genetic drift. 
 
-At the bottom panel, is the correlation between chi-sq test statistic for each marker and F<sub>st</sub> for each marker.
+**The bottom panel**: is the correlation between chi-sq test statistic for each marker and F<sub>st</sub> for each marker.
 
 ***********
 
 **EigenGWAS has been applied in such as studies below:**
 
-*****************
-1. **Evolution**
+Recent natural selection causes adaptive evolution of an avian polygenic trait, [**_Science_**, 2017, 358:365-8](http://science.sciencemag.org/content/358/6361/365)
+
+Signatures of negative selection in the genetic architecture of human complex traits, [**_Nat Genet_**, 2018, 50:746-53](https://www.ncbi.nlm.nih.gov/pubmed/29662166)
+
+Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
+
+Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
+
+Genomic variation, population history and within-archipelago adaptation between island bird populations, [**_R. Soc. Open Sci_**, 8: 201146](https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.201146)
+
+A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
+
+Social and spatial effects on genetic variation between foraging flocks in a wild bird population, [**_Molecular Ecology_**, 2017, 26:5807-19](http://onlinelibrary.wiley.com/doi/10.1111/mec.14291/full)
+
+Identifying loci with breeding potential across temperate and tropical adaptation via EigenGWAS and EnvGWAS, [**_Molecular Ecology_**, 2019, 28:3544-60](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.15169)
 
 Identification of genes associated with litter size combining genomic approaches in Luzhong mutton sheep, [**_Animal Genetics_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.13078)
 
@@ -134,27 +147,10 @@ Genome-wide analyses reveal footprints of divergent selection and popping-relate
 
 Whole‐genome SNP markers reveal conservation status, signatures of selection, and introgression in Chinese Laiwu pigs, [**_Evolutionary Applications_**, 2021, 14:383-98](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.13124)
 
-Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
-
-Recent natural selection causes adaptive evolution of an avian polygenic trait, [**_Science_**, 2017, 358:365-8](http://science.sciencemag.org/content/358/6361/365)
-
-****************************
-
-2. **Ecology**
-
 EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
 
 Variation among 532 genomes unveils the origin and evolutionary history of a global insect herbivore, [**_Nature Communication_**, 2020, 2321](https://www.nature.com/articles/s41467-020-16178-9#author-information)
 
-A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
-
-Social and spatial effects on genetic variation between foraging flocks in a wild bird population, [**_Molecular Ecology_**, 2017, 26:5807-19](http://onlinelibrary.wiley.com/doi/10.1111/mec.14291/full)
-
-Identifying loci with breeding potential across temperate and tropical adaptation via EigenGWAS and EnvGWAS, [**_Molecular Ecology_**, 2019, 28:3544-60](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.15169)
-
-************
-
-3. **Breeding**
 
 Identifying the unique characteristics of the Chinese indigenous pig breeds in the Yangtze River Delta region for precise conservation, [**_BMC Genomics_**, 2021, 22:151](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-021-07476-7)
 
@@ -176,14 +172,6 @@ Comparison of genetic diversity between Chinese and American soybean (Glycine ma
 
 Genome-wide association study for plant height and grain yield in rice under contrasting moisture regimes, [**_Front Plant Sci_**, 2016, 7:1801](https://www.frontiersin.org/articles/10.3389/fpls.2016.01801/full)
 
-
-***************
-
-4. **Human genetics**
-
-Signatures of negative selection in the genetic architecture of human complex traits, [**_Nat Genet_**, 2018, 50:746-53](https://www.ncbi.nlm.nih.gov/pubmed/29662166)
-
-Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
 
 Using information of relatives in genomic prediction to apply effective stratified medicine, [**_Sci Reports_**, 2017, 7:42091](https://www.nature.com/articles/srep42091)
 
