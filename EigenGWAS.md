@@ -127,6 +127,8 @@ Leveraging GWAS for complex traits to detect signatures of natural selection in 
 
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
 
+On the importance of time scales when studying adaptive evolution, [_**Evol Lett**_, 2019, 3(3):240–247](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.86)
+
 Genomic variation, population history and within-archipelago adaptation between island bird populations, [**_R. Soc. Open Sci_**, 8: 201146](https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.201146)
 
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
