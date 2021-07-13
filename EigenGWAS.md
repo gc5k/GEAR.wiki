@@ -187,6 +187,7 @@ Fast principal components analysis reveals independent evolution of _ADH1B_ gene
 
 Analysis of selection signatures on the Z chromosome of bidirectional selection broiler lines for the assessment of abdominal fat content，[**_BMC Genomic Data_**, 2021, 22:18](https://bmcgenomdata.biomedcentral.com/articles/10.1186/s12863-021-00971-6)
 
+Agronomic, physiological and genetic changes associated with evolution, migration and modern breeding in durum wheat, [**_Front Plant Sci_**, 2021:674470](https://www.frontiersin.org/articles/10.3389/fpls.2021.674470/full)
 
 **************
 
