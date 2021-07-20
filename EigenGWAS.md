@@ -1,13 +1,15 @@
 **EigenGWAS is designed to find ancestry informative markers (AIM) and loci under selection**.
 
-**Citation:** Chen, G.B., S.H. Lee, ZX Zhu, B Benyamin, MM Robinson, EigenGWAS: finding loci under selection through genome-wide association studies of eigenvectors in structured populations, [_Heredity_, 2016, 117:51-61](https://www.nature.com/articles/hdy201625)
+**Citation:** Chen, G.B., S.H. Lee, ZX Zhu, B Benyamin, MM Robinson, EigenGWAS: finding loci under selection through genome-wide association studies of eigenvectors in structured populations, [**_Heredity_**, 2016, 117:51-61](https://www.nature.com/articles/hdy201625)
 
 The latest EigenGWAS in GEAR can be downloaded [**HERE**](https://github.com/gc5k/GEAR/releases/latest).
 
 Demon can be downloaded from [HERE@dropbox](https://www.dropbox.com/sh/7fbp5qn0t1ia0ol/AAALkBZbNsxb_MOXgYUY_qlra?dl=0), if not available in China, please try [THERE@JianguoCloud](https://www.jianguoyun.com/p/Da5QS7sQ6srwBRjesxE).
 
 
-An new visualized implementation of **EigenGWAS**, published in [**_Mol Ecol Res_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370), can be found at [**eigengwas.com**](https://www.EigenGWAS.com).
+An new visualized implementation for EigenGWAS is available at [www.eigengwas.com](www.eigengwas.com)
+
+**Citation:** Qi, GA, et al, EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370).
 
 ***
 
@@ -125,6 +127,8 @@ Signatures of negative selection in the genetic architecture of human complex tr
 
 Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
 
+EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
+
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
 
 On the importance of time scales when studying adaptive evolution, [_**Evol Lett**_, 2019, 3:240–247](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.86)
@@ -151,8 +155,6 @@ Genome-wide analyses reveal footprints of divergent selection and popping-relate
 
 Whole‐genome SNP markers reveal conservation status, signatures of selection, and introgression in Chinese Laiwu pigs, [**_Evolutionary Applications_**, 2021, 14:383-98](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.13124)
 
-EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
-
 Variation among 532 genomes unveils the origin and evolutionary history of a global insect herbivore, [**_Nature Communication_**, 2020, 2321](https://www.nature.com/articles/s41467-020-16178-9#author-information)
 
 
@@ -166,7 +168,7 @@ Characterization of genetic diversity and genome-wide association mapping of thr
 
 Discovery of selection‐driven genetic differences of Duroc, Landrace, and Yorkshire pig breeds by EigenGWAS and F<sub>st</sub> analyses, [**_Animal Genetics_**, 2020, 51:531-40](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.12946)
 
-Genome-wide variation patterns between landraces and cultivars uncover divergent selection during modern wheat breeding, [**_Theor Appl Genet_**, 2019, 132:2509–23](https://link.springer.com/article/10.1007/s00122-019-03367-4)
+Genome-wide variation patterns between landraces and cultivars uncover divergent selection during modern wheat breeding, [**_Theor Appl Genetics_**, 2019, 132:2509–23](https://link.springer.com/article/10.1007/s00122-019-03367-4)
 
 Genome-Wide Analyses Reveal Footprints of Divergent Selection and Drought Adaptive Traits in Synthetic-Derived Wheats, [**_G3_**, 2019, 9:1957-73](https://www.g3journal.org/content/9/6/1957.abstract)
 
