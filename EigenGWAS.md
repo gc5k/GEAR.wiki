@@ -192,6 +192,8 @@ Analysis of selection signatures on the Z chromosome of bidirectional selection 
 Agronomic, physiological and genetic changes associated with evolution, migration and modern breeding in durum wheat, [**_Front Plant Sci_**, 2021:674470](https://www.frontiersin.org/articles/10.3389/fpls.2021.674470/full)
 
 Characterization of the genetic basis of local adaptation of wheat landraces from Iran and Pakistan using genome-wide association study, [**_Plant Genome_**, 2021, e20096](https://acsess.onlinelibrary.wiley.com/doi/10.1002/tpg2.20096)
+
+The pink salmon genome: uncovering the genomic consequences of a strict two-year life-cycle, [**_bioRxiv_**,  https://doi.org/10.1101/2021.08.05.455323](https://www.biorxiv.org/content/10.1101/2021.08.05.455323v1)
 **************
 
 [Return to GEAR Home](https://github.com/gc5k/GEAR/wiki)
