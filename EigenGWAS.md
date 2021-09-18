@@ -129,6 +129,8 @@ Leveraging GWAS for complex traits to detect signatures of natural selection in 
 
 EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
 
+A spectral theory for Wright’s inbreeding coefficients and related quantities, [**_PLoS Genet_**, 2021, 17:e1009665](file:///Users/gc5k/Desktop/journal.pgen.1009665.pdf)
+
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
 
 On the importance of time scales when studying adaptive evolution, [_**Evol Lett**_, 2019, 3:240–247](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.86)
