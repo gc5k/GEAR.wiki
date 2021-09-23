@@ -127,6 +127,9 @@ Signatures of negative selection in the genetic architecture of human complex tr
 
 Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
 
+A brief history and popularity of methods and tools used to estimate micro-evolutionary
+forces, [**_Ecology & Evolution_**, 2021, DOI: 10.1002/ece3.8076](https://onlinelibrary.wiley.com/doi/epdf/10.1002/ece3.8076)
+
 EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
 
 A spectral theory for Wright’s inbreeding coefficients and related quantities, [**_PLoS Genet_**, 2021, 17:e1009665](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009665)
