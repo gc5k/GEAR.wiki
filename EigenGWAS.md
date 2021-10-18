@@ -99,9 +99,9 @@ In the output file TSI_CEU.egwas, it contains fields
 | Freq | Frequency of the reference allele|
 | Beta | eigenGWAS effect |
 | SE | Standard deviation |
+| Chi | Chi-sq test statistic for the marker|
 | P | _p_-value |
 | P<sub>GC</sub> | _p_-value with GC correction |
-| Chi | Chi-sq test statistic for the marker|
 | N<sub>1</sub> | Individuals in subgroup 1|
 | Freq<sub>1</sub> | Frequency of the reference allele in subgroup 1|
 | N<sub>2</sub> | Individuals in subgroup 2|
