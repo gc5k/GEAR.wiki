@@ -140,6 +140,8 @@ On the importance of time scales when studying adaptive evolution, [_**Evol Lett
 
 Response to Perrier and Charmantier: On the importance of time scales when studying adaptive evolution, [_**Evol Lett**_, 2019, 3:248–253](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.112)
 
+Agronomic, physiological and genetic changes associated with evolution, migration and modern breeding in durum wheat, [_**Front Plant Sci**_, 2021, 12:674470](https://www.frontiersin.org/articles/10.3389/fpls.2021.674470/full)
+
 Genomic variation, population history and within-archipelago adaptation between island bird populations, [**_R. Soc. Open Sci_**, 8: 201146](https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.201146)
 
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
@@ -148,7 +150,7 @@ Social and spatial effects on genetic variation between foraging flocks in a wil
 
 Identifying loci with breeding potential across temperate and tropical adaptation via EigenGWAS and EnvGWAS, [**_Molecular Ecology_**, 2019, 28:3544-60](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.15169)
 
-Identification of genes associated with litter size combining genomic approaches in Luzhong mutton sheep, [**_Animal Genetics_**](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.13078)
+Identification of genes associated with litter size combining genomic approaches in Luzhong mutton sheep, [**_Animal Genetics_**, 2021, 52:545-9](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.13078)
 
 Labelling Selective Sweeps Used in Durum Wheat Breeding from a Diverse and Structured Panel of Landraces and Cultivars, [**_Biology_**, 2021, 10:258](https://doi.org/10.3390/biology10040258)
 
