@@ -7,7 +7,7 @@ The latest EigenGWAS in GEAR can be downloaded [**HERE**](https://github.com/gc5
 Demon can be downloaded from [HERE@dropbox](https://www.dropbox.com/sh/7fbp5qn0t1ia0ol/AAALkBZbNsxb_MOXgYUY_qlra?dl=0), if not available in China, please try [THERE@JianguoCloud](https://www.jianguoyun.com/p/Da5QS7sQ6srwBRjesxE).
 
 
-An new visualized implementation for EigenGWAS is available at [www.eigengwas.com](www.eigengwas.com)
+An new visualized implementation for EigenGWAS is available at [www.EigenGWAS.com](http://www.eigengwas.com/app/EigenGWAS)
 
 **Citation:** Qi, GA, et al, EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370).
 
