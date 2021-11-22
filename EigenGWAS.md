@@ -138,6 +138,8 @@ On the importance of time scales when studying adaptive evolution, [_**Evol Lett
 
 Response to Perrier and Charmantier: On the importance of time scales when studying adaptive evolution, [_**Evol Lett**_, 2019, 3:248–253](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.112)
 
+Trends of genetic changes uncovered by Env- and Eigen-GWAS in wheat and barley, [**_Theor Appl Genet_**, 2021](https://link.springer.com/article/10.1007/s00122-021-03991-z)
+
 Agronomic, physiological and genetic changes associated with evolution, migration and modern breeding in durum wheat, [_**Front Plant Sci**_, 2021, 12:674470](https://www.frontiersin.org/articles/10.3389/fpls.2021.674470/full)
 
 Genomic variation, population history and within-archipelago adaptation between island bird populations, [**_R. Soc. Open Sci_**, 8: 201146](https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.201146)
@@ -162,12 +164,9 @@ Whole‐genome SNP markers reveal conservation status, signatures of selection, 
 
 Variation among 532 genomes unveils the origin and evolutionary history of a global insect herbivore, [**_Nature Communication_**, 2020, 2321](https://www.nature.com/articles/s41467-020-16178-9#author-information)
 
-
 Identifying the unique characteristics of the Chinese indigenous pig breeds in the Yangtze River Delta region for precise conservation, [**_BMC Genomics_**, 2021, 22:151](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-021-07476-7)
 
 Whole genome variants across 57 pig breeds enable comprehensive identification of genetic signatures that underlie breed features, [**_J Anim Sci  Biotech_**, 2020, 11:115](https://jasbsci.biomedcentral.com/articles/10.1186/s40104-020-00520-8)
-
-Trends of genetic changes uncovered by Env- and Eigen-GWAS in wheat and barley, [**_bioRxiv_**, 2020, doi.org/10.1101/2020.11.27.400333](https://www.biorxiv.org/content/10.1101/2020.11.27.400333v1.full)
 
 Characterization of genetic diversity and genome-wide association mapping of three agronomic traits in Qingke barley (Hordeum Vulgare L.) in the Qinghai-Tibet Plateau, [**_Front Genet_**, 11:638](https://doi.org/10.3389/fgene.2020.00638)
 
