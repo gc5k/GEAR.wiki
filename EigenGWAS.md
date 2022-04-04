@@ -123,6 +123,8 @@ Recent natural selection causes adaptive evolution of an avian polygenic trait, 
 
 Signatures of negative selection in the genetic architecture of human complex traits, [**_Nat Genet_**, 2018, 50:746-53](https://www.ncbi.nlm.nih.gov/pubmed/29662166)
 
+Plant breeding highlights master genes in major regulatory pathways, [**_Mol Plant_**, 2022, 15:391-2](https://www.sciencedirect.com/science/article/abs/pii/S1674205222000612) 
+
 Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
 
 A brief history and popularity of methods and tools used to estimate micro-evolutionary
@@ -140,9 +142,9 @@ On the importance of time scales when studying adaptive evolution, [_**Evol Lett
 
 Response to Perrier and Charmantier: On the importance of time scales when studying adaptive evolution, [_**Evol Lett**_, 2019, 3:248–253](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.112)
 
-LEA 3: Factor models in population genetics and ecological genomics with R, [**_Mol Ecol Res_**, 2021, 21, 2738-48](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13366)
+LEA 3: Factor models in population genetics and ecological genomics with R, [**_Mol Ecol Res_**, 2021, 21:2738-48](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13366)
 
-Trends of genetic changes uncovered by Env- and Eigen-GWAS in wheat and barley, [**_Theor Appl Genet_**, 2021](https://link.springer.com/article/10.1007/s00122-021-03991-z)
+Trends of genetic changes uncovered by Env- and Eigen-GWAS in wheat and barley, [**_Theor Appl Genet_**, 2022, 135:667–678](https://link.springer.com/article/10.1007/s00122-021-03991-z)
 
 Agronomic, physiological and genetic changes associated with evolution, migration and modern breeding in durum wheat, [_**Front Plant Sci**_, 2021, 12:674470](https://www.frontiersin.org/articles/10.3389/fpls.2021.674470/full)
 
@@ -210,7 +212,7 @@ Agronomic, physiological and genetic changes associated with evolution, migratio
 
 Characterization of the genetic basis of local adaptation of wheat landraces from Iran and Pakistan using genome-wide association study, [**_Plant Genome_**, 2021, e20096](https://acsess.onlinelibrary.wiley.com/doi/10.1002/tpg2.20096)
 
-The pink salmon genome: uncovering the genomic consequences of a strict two-year life-cycle, [**_bioRxiv_**, 2021.08.05.455323](https://www.biorxiv.org/content/10.1101/2021.08.05.455323v1)
+The pink salmon genome: uncovering the genomic consequences of a strict two-year life-cycle, [**_PLoS ONE_**, 2021, 16:e0255752](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255752)
 
 **************
 
