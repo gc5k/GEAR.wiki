@@ -128,15 +128,15 @@ Plant breeding highlights master genes in major regulatory pathways, [**_Mol Pla
 Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
 
 A brief history and popularity of methods and tools used to estimate micro-evolutionary
-forces, [**_Ecology & Evolution_**, 2021, DOI: 10.1002/ece3.8076](https://onlinelibrary.wiley.com/doi/epdf/10.1002/ece3.8076)
+forces, [**_Ecology & Evolution_**, 2021, 11:13723–43](https://onlinelibrary.wiley.com/doi/epdf/10.1002/ece3.8076)
 
 EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
 
 A spectral theory for Wright’s inbreeding coefficients and related quantities, [**_PLoS Genet_**, 2021, 17:e1009665](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009665)
 
-Looking for Local Adaptation: Convergent Microevolution in Aleppo Pine (_Pinus halepensis_), [**_Genes_**, 2019, 10, 673](https://www.mdpi.com/2073-4425/10/9/673)
+Looking for Local Adaptation: Convergent Microevolution in Aleppo Pine (_Pinus halepensis_), [**_Genes_**, 2019, 10:673](https://www.mdpi.com/2073-4425/10/9/673)
 
-Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evolution Letters**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
+Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evol Lett**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
 
 On the importance of time scales when studying adaptive evolution, [_**Evol Lett**_, 2019, 3:240–247](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.86)
 
@@ -150,7 +150,7 @@ Agronomic, physiological and genetic changes associated with evolution, migratio
 
 Inferences of genetic architecture of bill morphology in house sparrow using a high-density SNP array point to a polygenic basis, [**_Mol Ecology_**, 2018, 27:3498-514](https://onlinelibrary.wiley.com/doi/abs/10.1111/mec.14811)
 
-Genomic variation, population history and within-archipelago adaptation between island bird populations, [**_R. Soc. Open Sci_**, 8: 201146](https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.201146)
+Genomic variation, population history and within-archipelago adaptation between island bird populations, [**_R Soc Open Sci_**, 2021, 8::201146](https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.201146)
 
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
 
@@ -166,7 +166,7 @@ Sun et al.’s study led to the underperformance of EigenGWAS, [**_Heredity_**, 
 
 Application of partial least squares in exploring the genome selection signatures between populations, [**_Heredity_**, 2019, 122:288–293](https://www.nature.com/articles/s41437-018-0121-y)
 
-The sockeye salmon genome, transcriptome, and analyses identifying population defining regions of the genome, [**_PLOS ONE_**, 2020, 15(10):e0240935](https://doi.org/10.1371/journal.pone.0240935)
+The sockeye salmon genome, transcriptome, and analyses identifying population defining regions of the genome, [**_PLoS ONE_**, 2020, 15:e0240935](https://doi.org/10.1371/journal.pone.0240935)
 
 Whole-genome resequencing provides insights into the evolution and divergence of the native domestic yaks of the Qinghai–Tibet Plateau, [**_BMC Evolutionary Biology_**, 2020, 20:137](https://bmcecolevol.biomedcentral.com/articles/10.1186/s12862-020-01702-8)
 
@@ -174,7 +174,7 @@ Genome-wide analyses reveal footprints of divergent selection and popping-relate
 
 Whole‐genome SNP markers reveal conservation status, signatures of selection, and introgression in Chinese Laiwu pigs, [**_Evolutionary Applications_**, 2021, 14:383-98](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.13124)
 
-Variation among 532 genomes unveils the origin and evolutionary history of a global insect herbivore, [**_Nature Communication_**, 2020, 2321](https://www.nature.com/articles/s41467-020-16178-9#author-information)
+Variation among 532 genomes unveils the origin and evolutionary history of a global insect herbivore, [**_Nature Communication_**, 2020, 11:2321](https://www.nature.com/articles/s41467-020-16178-9#author-information)
 
 Identifying the unique characteristics of the Chinese indigenous pig breeds in the Yangtze River Delta region for precise conservation, [**_BMC Genomics_**, 2021, 22:151](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-021-07476-7)
 
@@ -194,7 +194,7 @@ Comparison of genetic diversity between Chinese and American soybean (Glycine ma
 
 Genome-wide association study for plant height and grain yield in rice under contrasting moisture regimes, [**_Front Plant Sci_**, 2016, 7:1801](https://www.frontiersin.org/articles/10.3389/fpls.2016.01801/full)
 
-Genomic analysis reveals genes affecting distinct phenotypes among different Chinese and western pig breeds, [**_Sci Reports_**, 2018:13352](https://www.nature.com/articles/s41598-018-31802-x)
+Genomic analysis reveals genes affecting distinct phenotypes among different Chinese and western pig breeds, [**_Sci Reports_**, 2018, 8:13352](https://www.nature.com/articles/s41598-018-31802-x)
 
 Using information of relatives in genomic prediction to apply effective stratified medicine, [**_Sci Reports_**, 2017, 7:42091](https://www.nature.com/articles/srep42091)
 
@@ -204,7 +204,7 @@ Ancestors’ dietary patterns and environments could drive positive selection in
 
 Fast principal components analysis reveals independent evolution of _ADH1B_ gene in Europe and East Asia, [**_Am J Hum Genet_**, 2016, 98:456-72](https://linkinghub.elsevier.com/retrieve/pii/S0002-9297(16)00003-3)
 
-Analysis of selection signatures on the Z chromosome of bidirectional selection broiler lines for the assessment of abdominal fat content，[**_BMC Genomic Data_**, 2021, 22:18](https://bmcgenomdata.biomedcentral.com/articles/10.1186/s12863-021-00971-6)
+Analysis of selection signatures on the Z chromosome of bidirectional selection broiler lines for the assessment of abdominal fat content,[**_BMC Genomic Data_**, 2021, 22:18](https://bmcgenomdata.biomedcentral.com/articles/10.1186/s12863-021-00971-6)
 
 Consequences of PCA graphs, SNP codings, and PCA variants for elucidating population structure, [**_PLoS ONE_**, 2018, 14: e0218306](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218306)
 
