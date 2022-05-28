@@ -130,6 +130,9 @@ Leveraging GWAS for complex traits to detect signatures of natural selection in 
 A brief history and popularity of methods and tools used to estimate micro-evolutionary
 forces, [**_Ecology & Evolution_**, 2021, 11:13723–43](https://onlinelibrary.wiley.com/doi/epdf/10.1002/ece3.8076)
 
+Genome-wide association study of eigenvectors provides genetic insights into selective breeding for tomato metabolites
+, [**_BMC Biology_**, 2022, 20:120](https://link.springer.com/article/10.1186/s12915-022-01327-x)
+
 EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370)
 
 A spectral theory for Wright’s inbreeding coefficients and related quantities, [**_PLoS Genet_**, 2021, 17:e1009665](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009665)
