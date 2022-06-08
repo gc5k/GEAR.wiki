@@ -130,6 +130,8 @@ Leveraging GWAS for complex traits to detect signatures of natural selection in 
 A brief history and popularity of methods and tools used to estimate micro-evolutionary
 forces, [**_Ecology & Evolution_**, 2021, 11:13723–43](https://onlinelibrary.wiley.com/doi/epdf/10.1002/ece3.8076)
 
+GWAS Case Studies in Wheat, [**_Genome-wide Association Studies_**, 2022, 341-351](https://link.springer.com/protocol/10.1007/978-1-0716-2237-7_19)
+
 Genome-wide association study of eigenvectors provides genetic insights into selective breeding for tomato metabolites
 , [**_BMC Biology_**, 2022, 20:120](https://link.springer.com/article/10.1186/s12915-022-01327-x)
 
@@ -183,7 +185,7 @@ Identifying the unique characteristics of the Chinese indigenous pig breeds in t
 
 Whole genome variants across 57 pig breeds enable comprehensive identification of genetic signatures that underlie breed features, [**_J Anim Sci Biotech_**, 2020, 11:115](https://jasbsci.biomedcentral.com/articles/10.1186/s40104-020-00520-8)
 
-Characterization of genetic diversity and genome-wide association mapping of three agronomic traits in Qingke barley (Hordeum Vulgare L.) in the Qinghai-Tibet Plateau, [**_Front Genet_**, 2020, 11:638](https://doi.org/10.3389/fgene.2020.00638)
+Characterization of genetic diversity and genome-wide association mapping of three agronomic traits in Qingke barley (_Hordeum Vulgare_ L.) in the Qinghai-Tibet Plateau, [**_Front Genet_**, 2020, 11:638](https://doi.org/10.3389/fgene.2020.00638)
 
 Discovery of selection‐driven genetic differences of Duroc, Landrace, and Yorkshire pig breeds by EigenGWAS and F<sub>st</sub> analyses, [**_Animal Genetics_**, 2020, 51:531-40](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.12946)
 
@@ -193,7 +195,7 @@ Genome-wide analyses reveal footprints of divergent selection and drought adapti
 
 Identifying genetic differences between Dongxiang blue-shelled and white leghorn chickens using sequencing data, [**_G3_**, 2018, 8:469-76](http://www.g3journal.org/content/8/2/469)
 
-Comparison of genetic diversity between Chinese and American soybean (Glycine max (L.)) accessions revealed by high-density SNPs, [**_Front Plant Sci_**, 2017, 8:2014](https://www.frontiersin.org/articles/10.3389/fpls.2017.02014/full)
+Comparison of genetic diversity between Chinese and American soybean (_Glycine max_ (L.)) accessions revealed by high-density SNPs, [**_Front Plant Sci_**, 2017, 8:2014](https://www.frontiersin.org/articles/10.3389/fpls.2017.02014/full)
 
 Genome-wide association study for plant height and grain yield in rice under contrasting moisture regimes, [**_Front Plant Sci_**, 2016, 7:1801](https://www.frontiersin.org/articles/10.3389/fpls.2016.01801/full)
 
