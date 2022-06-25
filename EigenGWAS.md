@@ -209,7 +209,7 @@ Ancestors’ dietary patterns and environments could drive positive selection in
 
 Fast principal components analysis reveals independent evolution of _ADH1B_ gene in Europe and East Asia, [**_Am J Hum Genet_**, 2016, 98:456-72](https://linkinghub.elsevier.com/retrieve/pii/S0002-9297(16)00003-3)
 
-Analysis of selection signatures on the Z chromosome of bidirectional selection broiler lines for the assessment of abdominal fat content,[**_BMC Genomic Data_**, 2021, 22:18](https://bmcgenomdata.biomedcentral.com/articles/10.1186/s12863-021-00971-6)
+Analysis of selection signatures on the Z chromosome of bidirectional selection broiler lines for the assessment of abdominal fat content, [**_BMC Genomic Data_**, 2021, 22:18](https://bmcgenomdata.biomedcentral.com/articles/10.1186/s12863-021-00971-6)
 
 Consequences of PCA graphs, SNP codings, and PCA variants for elucidating population structure, [**_PLoS ONE_**, 2018, 14: e0218306](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218306)
 
