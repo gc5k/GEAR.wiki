@@ -139,6 +139,8 @@ EigenGWAS: An online visualizing and interactive application for detecting genom
 
 A spectral theory for Wright’s inbreeding coefficients and related quantities, [**_PLoS Genet_**, 2021, 17:e1009665](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009665)
 
+Analysis of historical selection in winter wheat, [**_bioRxiv_**, 2022.01.07.475391](https://www.biorxiv.org/content/10.1101/2022.01.07.475391v1)
+
 Looking for Local Adaptation: Convergent Microevolution in Aleppo Pine (_Pinus halepensis_), [**_Genes_**, 2019, 10:673](https://www.mdpi.com/2073-4425/10/9/673)
 
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evol Lett**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
