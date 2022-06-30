@@ -141,7 +141,7 @@ A spectral theory for Wright’s inbreeding coefficients and related quantities,
 
 Analysis of historical selection in winter wheat, [**_bioRxiv_**, 2022.01.07.475391](https://www.biorxiv.org/content/10.1101/2022.01.07.475391v1)
 
-Looking for Local Adaptation: Convergent Microevolution in Aleppo Pine (_Pinus halepensis_), [**_Genes_**, 2019, 10:673](https://www.mdpi.com/2073-4425/10/9/673)
+Looking for local adaptation: convergent microevolution in Aleppo Pine (_Pinus halepensis_), [**_Genes_**, 2019, 10:673](https://www.mdpi.com/2073-4425/10/9/673)
 
 Genomic associations with bill length and disease reveal drift and selection across island bird populations, [_**Evol Lett**_, 2018, 2:22-36](http://onlinelibrary.wiley.com/doi/10.1002/evl3.38/abstract)
 
@@ -167,7 +167,7 @@ Identifying loci with breeding potential across temperate and tropical adaptatio
 
 Identification of genes associated with litter size combining genomic approaches in Luzhong mutton sheep, [**_Animal Genetics_**, 2021, 52:545-9](https://onlinelibrary.wiley.com/doi/abs/10.1111/age.13078)
 
-Labelling Selective Sweeps Used in Durum Wheat Breeding from a Diverse and Structured Panel of Landraces and Cultivars, [**_Biology_**, 2021, 10:258](https://doi.org/10.3390/biology10040258)
+Labelling selective sweeps used in durum wheat breeding from a diverse and structured panel of landraces and cultivars, [**_Biology_**, 2021, 10:258](https://doi.org/10.3390/biology10040258)
 
 Sun et al.’s study led to the underperformance of EigenGWAS, [**_Heredity_**, 2019, 123:283–284](https://www.nature.com/articles/s41437-019-0199-x)
 
