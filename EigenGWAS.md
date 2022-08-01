@@ -141,7 +141,7 @@ A spectral theory for Wright’s inbreeding coefficients and related quantities,
 
 Genetic diversity and selection signatures in synthetic-derived wheats and modern spring wheat, [**_Front Plant Sci_**, 2022, 13:877496](https://www.frontiersin.org/articles/10.3389/fpls.2022.877496/full)
 
-Analysis of historical selection in winter wheat, [**_bioRxiv_**, 2022.01.07.475391](https://www.biorxiv.org/content/10.1101/2022.01.07.475391v1)
+Analysis of historical selection in winter wheat, [**_Theor Appl Genet_**, 2022](https://doi.org/10.1007/s00122-022-04163-3)
 
 Looking for local adaptation: convergent microevolution in Aleppo Pine (_Pinus halepensis_), [**_Genes_**, 2019, 10:673](https://www.mdpi.com/2073-4425/10/9/673)
 
