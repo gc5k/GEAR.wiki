@@ -130,6 +130,8 @@ Leveraging GWAS for complex traits to detect signatures of natural selection in 
 A brief history and popularity of methods and tools used to estimate micro-evolutionary
 forces, [**_Ecology & Evolution_**, 2021, 11:13723–43](https://onlinelibrary.wiley.com/doi/epdf/10.1002/ece3.8076)
 
+Discovering Loci for Breeding Prospective and Phenology in Wheat Mediterranean Landraces by Environmental and eigenGWAS, [**_Int J Mol Sci_**, 2023, 24:1700](https://www.mdpi.com/1422-0067/24/2/1700)
+
 GWAS Case Studies in Wheat, [**_Genome-wide Association Studies_**, 2022, 341-351](https://link.springer.com/protocol/10.1007/978-1-0716-2237-7_19)
 
 Genome-wide association study of eigenvectors provides genetic insights into selective breeding for tomato metabolites
