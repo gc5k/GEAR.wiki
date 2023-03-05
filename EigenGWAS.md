@@ -123,6 +123,8 @@ Recent natural selection causes adaptive evolution of an avian polygenic trait, 
 
 Signatures of negative selection in the genetic architecture of human complex traits, [**_Nat Genet_**, 2018, 50:746-53](https://www.ncbi.nlm.nih.gov/pubmed/29662166)
 
+Heritage genetics for adaptation to marginal soils in barley, [**_Trends in Plant Science_**, 2023, https://doi.org/10.1016/j.tplants.2023.01.008](https://www.cell.com/trends/plant-science/fulltext/S1360-1385(23)00027-4#secst0031)
+
 Plant breeding highlights master genes in major regulatory pathways, [**_Mol Plant_**, 2022, 15:391-2](https://www.sciencedirect.com/science/article/abs/pii/S1674205222000612) 
 
 Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
