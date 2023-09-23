@@ -127,6 +127,10 @@ Heritage genetics for adaptation to marginal soils in barley, [**_Trends in Plan
 
 Limitations and advantages of using metabolite-based genome-wide association studies: Focus on fruit quality traits, [**_Plant Science_**, 2023, 333:111748](https://www.sciencedirect.com/science/article/abs/pii/S0168945223001656)
 
+Genomic basis of selective breeding from the closest wild relative of large-fruited tomato, [**_Horticulture Research_**, 2023, 10: uhad142](https://academic.oup.com/hr/article/10/8/uhad142/7234335?login=true)
+
+Rapid genetic adaptation to a novel ecosystem despite a large founder event, [**_Mol Ecology_**, 2023, DOI: 10.1111/mec.17121](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.17121)
+
 Plant breeding highlights master genes in major regulatory pathways, [**_Mol Plant_**, 2022, 15:391-2](https://www.sciencedirect.com/science/article/abs/pii/S1674205222000612) 
 
 Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
