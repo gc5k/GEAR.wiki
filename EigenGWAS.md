@@ -125,6 +125,8 @@ Signatures of negative selection in the genetic architecture of human complex tr
 
 Heritage genetics for adaptation to marginal soils in barley, [**_Trends in Plant Science_**, 2023, https://doi.org/10.1016/j.tplants.2023.01.008](https://www.cell.com/trends/plant-science/fulltext/S1360-1385(23)00027-4#secst0031)
 
+The STROMICS genome study: deep whole-genome sequencing and analysis of 10K Chinese patients with ischemic stroke reveal complex genetic and phenotypic interplay, [**_Cell Discovery, 2023, 9:75](https://www.nature.com/articles/s41421-023-00582-8)
+
 Limitations and advantages of using metabolite-based genome-wide association studies: Focus on fruit quality traits, [**_Plant Science_**, 2023, 333:111748](https://www.sciencedirect.com/science/article/abs/pii/S0168945223001656)
 
 Genomic basis of selective breeding from the closest wild relative of large-fruited tomato, [**_Horticulture Research_**, 2023, 10: uhad142](https://academic.oup.com/hr/article/10/8/uhad142/7234335?login=true)
