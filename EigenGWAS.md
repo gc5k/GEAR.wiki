@@ -133,6 +133,10 @@ Rapid genetic adaptation to a novel ecosystem despite a large founder event, [**
 
 Plant breeding highlights master genes in major regulatory pathways, [**_Mol Plant_**, 2022, 15:391-2](https://www.sciencedirect.com/science/article/abs/pii/S1674205222000612) 
 
+Genetic diversity of North American popcorn germplasm and the effect of population structure on nicosulfuron response, [**_Crop Science_**, 2023](https://acsess.onlinelibrary.wiley.com/doi/epdf/10.1002/csc2.21039)
+
+GGoutlieR: an R package to identify and visualize unusual geo-genetic patterns of biological samples, [**_bioRxiv_**, 2023](https://www.biorxiv.org/content/10.1101/2023.04.06.535838v2.abstract)
+
 Leveraging GWAS for complex traits to detect signatures of natural selection in humans, [**_Cur Opinion in Genet Develop_**, 2018, 53:9-14](https://www.sciencedirect.com/science/article/pii/S0959437X18300121)
 
 A brief history and popularity of methods and tools used to estimate micro-evolutionary
