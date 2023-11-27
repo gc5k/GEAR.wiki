@@ -135,6 +135,8 @@ Genomic basis of selective breeding from the closest wild relative of large-frui
 
 Rapid genetic adaptation to a novel ecosystem despite a large founder event, [**_Mol Ecology_**, 2023, DOI: 10.1111/mec.17121](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.17121)
 
+Landscape genomics reveals adaptive genetic differentiation driven by multiple environmental variables in naked barley on the Qinghai-Tibetan Plateau, [**_Heredity_**, 2023, 131:316–326](https://www.nature.com/articles/s41437-023-00647-0?utm_source=hdy_etoc&utm_medium=email&utm_campaign=toc_41437_131_5-6&utm_content=20231125)
+
 Plant breeding highlights master genes in major regulatory pathways, [**_Mol Plant_**, 2022, 15:391-2](https://www.sciencedirect.com/science/article/abs/pii/S1674205222000612) 
 
 Genetic diversity of North American popcorn germplasm and the effect of population structure on nicosulfuron response, [**_Crop Science_**, 2023](https://acsess.onlinelibrary.wiley.com/doi/epdf/10.1002/csc2.21039)
