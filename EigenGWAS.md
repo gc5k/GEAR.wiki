@@ -181,7 +181,7 @@ Agronomic, physiological and genetic changes associated with evolution, migratio
 
 Inferences of genetic architecture of bill morphology in house sparrow using a high-density SNP array point to a polygenic basis, [**_Mol Ecology_**, 2018, 27:3498-514](https://onlinelibrary.wiley.com/doi/abs/10.1111/mec.14811)
 
-Genomic variation, population history and within-archipelago adaptation between island bird populations, [**_R Soc Open Sci_**, 2021, 8::201146](https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.201146)
+Genomic variation, population history and within-archipelago adaptation between island bird populations, [**_R Soc Open Sci_**, 2021, 8:201146](https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.201146)
 
 A sex-linked supergene controls sperm morphology and swimming speed in a songbird, [**_Nature Ecology & Evolution_**, 2017, 1:1168-76](https://www.nature.com/articles/s41559-017-0235-2)
 
