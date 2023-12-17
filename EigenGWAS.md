@@ -1,13 +1,14 @@
 **EigenGWAS conducts unsupervised F<sub>st</sub> scan for re-sequencing populations**.
 
-**Citation:** Chen, G.B., S.H. Lee, ZX Zhu, B Benyamin, MM Robinson, EigenGWAS: finding loci under selection through genome-wide association studies of eigenvectors in structured populations, [**_Heredity_**, 2016, 117:51-61](https://www.nature.com/articles/hdy201625)
+**Citation 1:** Chen, G.B., S.H. Lee, ZX Zhu, B Benyamin, MM Robinson, EigenGWAS: finding loci under selection through genome-wide association studies of eigenvectors in structured populations, [**_Heredity_**, 2016, 117:51-61](https://www.nature.com/articles/hdy201625).
+
+**Citation 2:** Qi, GA, et al, EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370). A new visualized implementation for EigenGWAS is available at [www.EigenGWAS.com](http://www.eigengwas.com/app/EigenGWAS).
+
 
 The latest EigenGWAS in GEAR can be downloaded [**HERE**](https://github.com/gc5k/GEAR/releases/latest). Demon can be downloaded from [Dropbox](https://www.dropbox.com/sh/7fbp5qn0t1ia0ol/AAALkBZbNsxb_MOXgYUY_qlra?dl=0), or [JianguoCloud](https://www.jianguoyun.com/p/Da5QS7sQ6srwBRjesxE).
 
 
-A new visualized implementation for EigenGWAS is available at [www.EigenGWAS.com](http://www.eigengwas.com/app/EigenGWAS)
 
-**Citation:** Qi, GA, et al, EigenGWAS: An online visualizing and interactive application for detecting genomic signatures of natural selection, [**_Mol Ecol Res_**, 2021, 21:1732-44](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13370).
 
 ***
 
