@@ -126,6 +126,8 @@ Signatures of negative selection in the genetic architecture of human complex tr
 
 Heritage genetics for adaptation to marginal soils in barley, [**_Trends in Plant Science_**, 2023, 28, 544-551](https://www.cell.com/trends/plant-science/fulltext/S1360-1385(23)00027-4#secst0031)
 
+Bottom-up perspective – The role of roots and rhizosphere in climate change adaptation and mitigation in agroecosystems, [**_Plant Soil_**](https://link.springer.com/article/10.1007/s11104-024-06626-6)
+
 The STROMICS genome study: deep whole-genome sequencing and analysis of 10K Chinese patients with ischemic stroke reveal complex genetic and phenotypic interplay, [**_Cell Discovery_**, 2023, 9:75](https://www.nature.com/articles/s41421-023-00582-8)
 
 PigBiobank: a valuable resource for understanding genetic and biological mechanisms of diverse complex traits in pigs, [**_Nucleic Acids Research_**, 2023, gkad1080](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkad1080/7416814)
