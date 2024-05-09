@@ -134,6 +134,10 @@ PigBiobank: a valuable resource for understanding genetic and biological mechani
 
 Genotype-by-environment interactions and local adaptation shape selection in the US National Chip Processing Trial, [**_Theor App Genet_**, 2024, 137:99](https://link.springer.com/article/10.1007/s00122-024-04610-3)
 
+Genomic wide association study and selective sweep analysis identify genes associated with improved yield under drought in Turkish winter wheat germplasm, [**_Sci Reports_**, 2024, 14:8431](https://www.nature.com/articles/s41598-024-57469-1)
+
+Genotype–environment associations reveal genes potentially linked to avian malaria infection in populations of an endemic island bird, [**_Mol Ecology_**, 2024](https://doi.org/10.1111/mec.17329)
+
 Limitations and advantages of using metabolite-based genome-wide association studies: Focus on fruit quality traits, [**_Plant Science_**, 2023, 333:111748](https://www.sciencedirect.com/science/article/abs/pii/S0168945223001656)
 
 Genomic basis of selective breeding from the closest wild relative of large-fruited tomato, [**_Horticulture Research_**, 2023, 10: uhad142](https://academic.oup.com/hr/article/10/8/uhad142/7234335?login=true)
