@@ -7,6 +7,7 @@
 
 The latest EigenGWAS in GEAR can be downloaded [**HERE**](https://github.com/gc5k/GEAR/releases/latest). Demon can be downloaded from [Dropbox](https://www.dropbox.com/sh/7fbp5qn0t1ia0ol/AAALkBZbNsxb_MOXgYUY_qlra?dl=0), or [JianguoCloud](https://www.jianguoyun.com/p/Da5QS7sQ6srwBRjesxE).
 
+**This one is retiring, and a much powerful version has been realized** [here!!](https://github.com/gc5k/gear2).
 
 
 
