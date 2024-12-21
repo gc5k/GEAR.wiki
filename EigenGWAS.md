@@ -129,6 +129,8 @@ Heritage genetics for adaptation to marginal soils in barley, [**_Trends in Plan
 
 Bottom-up perspective – The role of roots and rhizosphere in climate change adaptation and mitigation in agroecosystems, [**_Plant Soil_**](https://link.springer.com/article/10.1007/s11104-024-06626-6)
 
+Deciphering genetic characteristics of South China and North China indigenous pigs through selection signatures, [**_BMC Genomics_**, 2024, 25:1191](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-024-11119-y)
+
 The STROMICS genome study: deep whole-genome sequencing and analysis of 10K Chinese patients with ischemic stroke reveal complex genetic and phenotypic interplay, [**_Cell Discovery_**, 2023, 9:75](https://www.nature.com/articles/s41421-023-00582-8)
 
 PigBiobank: a valuable resource for understanding genetic and biological mechanisms of diverse complex traits in pigs, [**_Nucleic Acids Research_**, 2023, gkad1080](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkad1080/7416814)
